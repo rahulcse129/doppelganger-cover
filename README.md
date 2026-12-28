@@ -5,7 +5,14 @@ COVER (Cost-Optimized Verification through Evidence Reuse) will select valid
 counterfactual tests within a follow-up inference budget, reuse each image read
 across fields, and release only original values allowed by a calibrated policy.
 
-**Current state: Phase 6 passed for the metadata-assisted synthetic experiment.**
+**Current state: Phase 7 held-out collection setup ready; actual results pending.**
+Use [phase7_colab.ipynb](notebooks/phase7_colab.ipynb) with the frozen T4/Python
+environment and HF_TOKEN secret. Run seven cells individually and return the
+evidence ZIP. All six methods require roughly three hours plus loading, with
+resumable checkpoints and shared reads. See [the final-run guide](docs/PHASE7.md).
+No held-out metrics have been computed or used to retune the freeze.
+
+Phase 6 passed for the metadata-assisted synthetic experiment.
 Reviewed thirty calibration pages and the separate live practice input, verified
 zero-call replay, and froze **one follow-up / 50 seconds / threshold 0.25**.
 Calibration coverage is 228/270 (84.44%) with zero observed accepted errors.

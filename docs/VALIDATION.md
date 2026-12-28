@@ -330,3 +330,25 @@ source commit `b457273fbd1565a585b92ddb291257aac1580d12`. The final contract
 passes --require-frozen with no blockers and freeze source/artifact checks pass.
 Scope is synthetic diagnostic; unverified external pages count zero. Practice
 demonstrates safe unlocalized review only. No held-out inference was started.
+
+## Phase 7 setup — actual held-out collection pending
+
+Full CPU regression: **259 passed in 154.50 seconds**, including twelve new
+tests for comparison ordering, shared historical costs, fixed/random/exhaustive
+caps, frozen-policy value preservation, invalid JSON/native nulls, reserved-read
+replay, notebook split isolation, full fifty-document/six-method live/replay
+control flow with a labelled unit reader, audit comparison and standalone charts.
+All invented outputs/figures stay in pytest temporary storage and are not model
+evidence. No held-out truth values were scored locally.
+
+Verified the original Phase 6 commit/artifact hashes without modification. Built
+the held-out notebook with fifty fixed images/five families, diagnostic contexts
+and no truth-value files. Locked added method/scoring/self-check source hashes in
+phase7.protocol.json before any actual final responses. The local plan requests
+zero model calls, keeps threshold 0.25 and one-read/50s matched caps, and discloses
+the exhaustive/self-check reference workload (about 231 reads, up to 251 initially).
+
+Collection/replay and the trusted local replay-then-score evaluator are prepared.
+Actual Colab outputs, method scores, bootstrap/curves, target assessment and
+failure inspection remain pending. CPU tests cannot pass G7. No automatic runtime
+localization, external sample or held-out numerical gain is claimed.

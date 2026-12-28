@@ -269,3 +269,25 @@ or statistical guarantee is inferred. Source commit is
 b457273fbd1565a585b92ddb291257aac1580d12, with separate frozen config/policy/hash
 artifacts. External pages remain deferred and count zero. Live practice verifies
 unknown-localization safe fallback. G6 passes for this scope; stop before Phase 7.
+
+## D016 — Frozen held-out comparisons, additive protocol before inference
+
+The user authorized Phase 7. Preserve all Phase 6 hash-bound source/config/policy
+bytes. Add a held-out-only collector and explicit comparison supplement before
+any actual final response. Package fifty images/five families and diagnostic
+regions/answerability, excluding truth values. Commit the new protocol/source
+before the Colab handoff. Do not tune the threshold, budget, prompts or heuristics.
+
+Collect six methods with a shared actual-read cache. COVER/fixed/random use the
+frozen one-read/50s cap and release policy. Exhaustive collects all eligible image
+groups at separately reported cost; self-check adds one schema reread with the
+unverified original answer. Vanilla/self-check release their own non-null reader
+values without a calibrated verification claim. Self-check's original-answer
+flagging/rejection metrics are not directly comparable and remain undefined.
+
+Report physical unique read cost separately from per-method historical cost.
+No-test selective is included; nonadaptive priority is identical at max_tests=1;
+do not fabricate repeated per-field reads. Lock all added method/scoring rules
+before final outputs, keep errors/native nulls and full denominators, and score
+locally only after provenance/replay checks. Descriptive curves cannot retune the
+frozen operating point. G7 remains pending real Colab outputs and final review.

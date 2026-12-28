@@ -1,0 +1,32 @@
+{
+  "version": "phase7.comparisons.v1",
+  "scope": "metadata_assisted_synthetic_only",
+  "phase6_freeze_sha256": "dc77f18cf091d6dc282234237eca4f0cb9f1da66dbd25f8c9cfbd61bdc1442b4",
+  "manifest_sha256": "869360d3e574d0fe70e5f26e7493e6d9f81dc5c32cd6cebddd8a9ecb2c617f8d",
+  "source_sha256": {
+    "src/final_methods.py": "b9263162bfca0515bf3610377599f2a89976eb13ba8732674b036f29e0196bfc",
+    "scripts/final_eval.py": "b37e23212908065bbdb9b3d040bb0746f2ff70de57aa639f28fff1a70cfbef03",
+    "scripts/build_final_colab.py": "8cd777fc11483248fa6d7be5026717f0a65a5a14692f700078b06a0987059d6d",
+    "scripts/evaluate_final.py": "a4c2771fe76e8399a9ab14f761de4908bb909e793b20dd72feed5cf0687cd5b7",
+    "prompts/self_check.v1.txt": "467fcd8eff7cefe5a56ae1f394b46676e8307eb2049c3fff55f377ffba5049f2",
+    "configs/phase7.runtime.json": "04a9b15cc13c33e25e2edd635d2525e770c3b719170591a91214ebdfc8eeb6e3"
+  },
+  "random_seed": 20261225,
+  "random_order_rule": "Sort image groups by minimum test ID, shuffle with seed + integer(source_sha256 first 16 hex digits)",
+  "fixed_order": [
+    "value_swap",
+    "evidence_drop",
+    "distractor_shift"
+  ],
+  "self_check_rule": "One new image/schema read with original prompt, locked review instruction and unverified original raw answer",
+  "direct_release": "Vanilla and self-check release their own non-null normalized outputs without claiming verification",
+  "transform_release": "Same frozen threshold, supported evidence, no failures and passing relation requirements",
+  "physical_cost": "Union of actual keyed reads, plus separately reported warm-up/loading; do not sum shared method costs",
+  "core_modified": false,
+  "outputs_inspected_to_choose_rules": false,
+  "ablations": {
+    "no_test_selective": "included",
+    "no_adaptive_priority": "identical to COVER at frozen max_tests=1",
+    "per_field": "not run; cannot invent measured repeated reads"
+  }
+}

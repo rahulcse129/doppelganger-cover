@@ -1,4 +1,11 @@
-# GPU workstream — Phases 1–6
+# GPU workstream — Phases 1–7
+
+Current work uses **phase7_colab.ipynb**. It contains fifty held-out images and
+explicit diagnostic metadata, with no truth-value files. Run seven cells with
+the frozen calibration T4/Python environment and existing HF_TOKEN secret;
+allow about three hours plus loading for the six-method reference collection.
+Return `phase7-heldout-evidence.zip`, including partial evidence on interruption.
+No final metric/target claim exists yet. See `docs/PHASE7.md`.
 
 Current work uses **phase6_colab.ipynb**: thirty calibration pages and one distinct
 practice page, no truth values or held-out pages. Run seven cells individually

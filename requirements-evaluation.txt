@@ -1,0 +1,3 @@
+# Local independent scoring and chart export; not required in the Colab collector.
+-r requirements-dev.txt
+matplotlib==3.10.7

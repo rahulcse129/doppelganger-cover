@@ -1,0 +1,41 @@
+{
+  "phase": 7,
+  "gate": "pending_actual_heldout_evidence_review_scoring_and_failure_inspection",
+  "cpu_tests_passed": 259,
+  "cpu_test_seconds": 154.5,
+  "new_tests": 12,
+  "actual_model_calls": 0,
+  "held_out_pages": 50,
+  "held_out_families": 5,
+  "truth_values_embedded": false,
+  "actual_held_out_outputs_received": false,
+  "held_out_truth_scored": false,
+  "scope": "metadata_assisted_synthetic_only",
+  "phase6_freeze_unchanged": true,
+  "threshold": 0.25,
+  "matched_max_tests": 1,
+  "matched_seconds_cap": 50,
+  "expected_initial_reads": "about 231",
+  "maximum_initial_reads": 251,
+  "methods": [
+    "vanilla",
+    "self_check",
+    "fixed_order",
+    "random",
+    "exhaustive",
+    "cover"
+  ],
+  "implementation_sha256": {
+    "src/final_methods.py": "b9263162bfca0515bf3610377599f2a89976eb13ba8732674b036f29e0196bfc",
+    "scripts/final_eval.py": "b37e23212908065bbdb9b3d040bb0746f2ff70de57aa639f28fff1a70cfbef03",
+    "scripts/build_final_colab.py": "8cd777fc11483248fa6d7be5026717f0a65a5a14692f700078b06a0987059d6d",
+    "scripts/evaluate_final.py": "a4c2771fe76e8399a9ab14f761de4908bb909e793b20dd72feed5cf0687cd5b7",
+    "configs/heldout.manifest.json": "869360d3e574d0fe70e5f26e7493e6d9f81dc5c32cd6cebddd8a9ecb2c617f8d",
+    "configs/phase7.protocol.json": "5ffade4ddf9961525f95290eea2db6b1e0c4108a583df7676263eb388af867ef",
+    "configs/phase7.runtime.json": "04a9b15cc13c33e25e2edd635d2525e770c3b719170591a91214ebdfc8eeb6e3",
+    "prompts/self_check.v1.txt": "467fcd8eff7cefe5a56ae1f394b46676e8307eb2049c3fff55f377ffba5049f2",
+    "requirements-evaluation.txt": "6893b449b5a044a097a98a2473476340eb5795e7ececd2dbd8521adcf60e8ac2",
+    "notebooks/phase7_colab.ipynb": "bb8106a200cbd9af699f6de32ce7540c174f2c5923836d8f05a5672949f34fe4",
+    "tests/test_final_eval.py": "88f9bde1f4bca14ba1f85ed717dd87d3c9a8a8484cf65e195508cef0c2ba60c5"
+  }
+}

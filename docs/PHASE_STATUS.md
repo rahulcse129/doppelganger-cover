@@ -124,6 +124,21 @@ do not claim automatic runtime detection. External pages remain deferred, runtim
 localization unverified, and held-out results unopened. Frozen source commit is
 `b457273fbd1565a585b92ddb291257aac1580d12`. Full CPU suite: 247 passed.
 
+## Phase 7 — Held-out collection and final comparisons
+
+| Task | Status | Evidence / remaining dependency |
+| --- | --- | --- |
+| 7.1 Actual held-out reads | In progress | Fifty held-out sources/five families packaged; durable live/replay runner; actual Colab evidence pending |
+| 7.2 Method comparison | Implemented for collection | Vanilla, self-check, fixed, seeded random, exhaustive and frozen COVER; shared keyed reads; additive protocol locked before responses |
+| 7.3 Metrics and targets | Implementation prepared | Trusted replay-then-score evaluator, frozen metrics/bootstrap and target assessment; actual scores pending |
+| 7.4 Curves and uncertainty | Implementation prepared | Standalone PNG/SVG risk–coverage and cost–risk outputs; real figures await actual outputs |
+| 7.5 Failure inspection | Pending real outputs | Preserve all incorrect outputs and withheld supported fields; no difficult cases omitted |
+| 7.6 Reproduction | CPU validation recorded separately | Self-contained seven-cell notebook, source/artifact guards, checkpoint and zero-call replay; actual replay pending |
+
+**G7: In progress.** Frozen Phase 6 artifacts remain unchanged. This is explicitly
+metadata-assisted synthetic evaluation; no held-out performance or target
+achievement is claimed until actual outputs pass review. See `PHASE7.md`.
+
 ## Remaining phases
 
 | Phase | Status | Exit evidence required |
@@ -134,7 +149,7 @@ localization unverified, and held-out results unopened. Frozen source commit is
 | 4 Test operators | Construction gate Passed | Three guarded repeatable operators; 194 CPU tests; 52 valid development edits, eight skips; no follow-up model evidence |
 | 5 COVER engine | Passed for diagnostic development pilot | Eight genuine follow-ups, 66 passing relations, enforced budgets and independently reproduced zero-call replay |
 | 6 Calibration/freeze | Passed for synthetic diagnostic scope | Actual calibration/practice, selected threshold/budget, source commit and verified freeze artifacts |
-| 7 Final evaluation | Not started | Genuine held-out comparisons, raw counts, curves and failures |
+| 7 Final evaluation | In progress; Colab collection ready | Genuine held-out comparisons, raw counts, curves, uncertainty and failure review pending |
 | 8 Product and QA | Not started | Unseen upload workflow, evidence display and model/error states |
 | 9 Submission | Not started | Public reproduction, final write-up/video and portal receipt |
 

@@ -1,0 +1,5 @@
+Review your previous extraction against the same invoice image. Recheck every
+field directly from the image, including missing and ambiguous values. Apply the
+original extraction instructions above and return only the complete nine-key JSON.
+The previous extraction is an unverified model answer, not source evidence:
+{previous_output}

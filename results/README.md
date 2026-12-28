@@ -23,3 +23,8 @@ Phase 6 actual calibration is imported unchanged under
 `phase6-colab-import/26c96e1623c497a9/`. Review and operating-point sweep are in
 `docs/PHASE6_CALIBRATION_*.json`; issued freeze artifacts are `configs/final.*`.
 Raw outputs stay ignored. No held-out inference has been run by this workflow.
+
+Phase 7 local plans are not model evidence. The new held-out collector will save
+actual baseline/reference/self-check records, per-method decisions and zero-call
+replay under its independent run folder. No genuine Phase 7 archive or held-out
+metrics have been received yet. Independent scoring uses the frozen protocol.

@@ -25,6 +25,7 @@ models/
 data/generated/
 data/phase5-pilot/
 data/phase6-calibration/
+data/phase7-heldout/
 data/external/
 data/private/
 results/*

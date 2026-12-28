@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "environment": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0",
+        "torchvision": "0.25.0",
+        "transformers": "4.57.6",
+        "accelerate": "1.12.0",
+        "huggingface_hub": "0.36.0",
+        "einops": "0.8.1",
+        "Pillow": "12.0.0",
+        "bitsandbytes": "0.49.0",
+        "pydantic": "2.12.5",
+        "PyYAML": "6.0.3"
+      }
+    },
+    "gpu": "Tesla T4",
+    "precision": "4bit",
+    "compute_dtype": "torch.bfloat16",
+    "total_memory_bytes": 15637086208,
+    "cuda_version": "12.8"
+  },
+  "sha256": "6b464bb7f73f99a23724e9a48559fd64c3aa5faba7b32d0c04b8383a53fb056c"
+}
