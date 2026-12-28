@@ -51,8 +51,8 @@ results/submission-site.zip; index.html is at the ZIP root.
 
 https://github.com/rahulcse129/doppelganger-cover
 
-Use a real repository URL if published. Otherwise upload the provided source ZIP
-in the Source Code field. No repository URL has been created by this workflow.
+The public repository is linked above. You can also upload the provided source
+ZIP in the Source Code field.
 
 ## Instructions to Run - paste into the form
 
