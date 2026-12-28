@@ -79,8 +79,9 @@ the visible 3 MB per-image limit. They show the actual local webpage.
 
 ## Video URL
 
-Record and host an actual demo/pitch video, then use its public or accessible
-unlisted URL. No video has been recorded or published by this workflow.
+https://doppelganger-cover-patram.talentedball256.chatgpt.site/video.html
+
+Captioned, silent two-minute recording using saved synthetic examples and calibration evidence. Final held-out evaluation remains pending.
 
 Suggested two-minute recording:
 

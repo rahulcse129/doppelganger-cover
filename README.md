@@ -1,6 +1,7 @@
 # Doppelgänger + COVER
 
 [Public demo](https://doppelganger-cover-patram.talentedball256.chatgpt.site) ·
+[Two-minute video](https://doppelganger-cover-patram.talentedball256.chatgpt.site/video.html) ·
 [GitHub repository](https://github.com/rahulcse129/doppelganger-cover)
 
 A reliability firewall for single-page invoice extraction with **Patram 1.5**.
