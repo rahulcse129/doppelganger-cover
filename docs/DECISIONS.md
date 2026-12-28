@@ -254,3 +254,18 @@ is implied by the empirical cap or document bootstrap.
 G6 stays In progress pending actual Colab collection/replay/practice, independent
 review, selection and committed source/configuration freeze. No final threshold,
 held-out result or frozen final.yaml is created during setup.
+
+## D015 — Reviewed calibration and bounded synthetic freeze
+
+The returned actual run passes source/model/runtime, image/mask, cache, budget
+and replay checks. Account for 86 reads: thirty baselines, 54 follow-ups, practice
+and warm-up. Open calibration labels only after verifying collection; apply the
+prespecified grid and objective without tuning source/prompt/risk features.
+
+Select threshold 0.25 and one follow-up/50s: 84.44% calibration coverage, zero
+observed accepted errors. All four original errors are withheld by diagnostic
+answerability/localization, not failed transformations. No runtime/causal gain
+or statistical guarantee is inferred. Source commit is
+b457273fbd1565a585b92ddb291257aac1580d12, with separate frozen config/policy/hash
+artifacts. External pages remain deferred and count zero. Live practice verifies
+unknown-localization safe fallback. G6 passes for this scope; stop before Phase 7.

@@ -111,14 +111,18 @@ localization and reliability gain remain unestablished. See
 | Task | Status | Evidence / remaining dependency |
 | --- | --- | --- |
 | 6.1 Development timing/utility | Passed for development estimate | Eight verified reads yield 50s admission estimate; eligibility-based utility; small-sample limitation retained |
-| 6.2 Actual calibration | In progress | Thirty-page calibration-only notebook and durable collection/replay implemented; actual outputs pending |
-| 6.3 Threshold/default budget | In progress | Fixed grid, budgets 0/1/2 and empirical risk/coverage/cost rule specified; no actual selection or final.yaml issued |
+| 6.2 Actual calibration | Passed | Thirty genuine baselines, 54 follow-ups, one practice read and one warm-up; exact source/assets and zero-call replay verified |
+| 6.3 Threshold/default budget | Passed for diagnostic experiment | Prespecified rule selects threshold 0.25, one follow-up/50s; 228/270 accepted, zero observed accepted errors on calibration |
 | 6.4 Metrics | Implemented; CPU validation recorded separately | Explicit counts, null denominators, failed parses, native nulls, shared relations and document bootstrap |
-| 6.5 Replay/live practice | In progress | Cache-only planning and collection replay; distinct runtime practice page with unknown localization; real output pending |
-| 6.6 Commit/config freeze | Blocked pending evidence | Calibration review, selected policy and source commit required; no held-out inference started |
+| 6.5 Replay/live practice | Passed for safe fallback | All 85 records replay without model loading; distinct live practice source has no hidden boxes and routes to review |
+| 6.6 Commit/config freeze | Passed for synthetic diagnostic scope | Committed source, final.yaml, calibrated policy receipt and hash-bound freeze verified; held-out inference not started |
 
-**G6: In progress.** See `PHASE6.md`. CPU construction and unit readers cannot
-substitute for actual calibration/practice outputs or a committed evaluation freeze.
+**G6: Passed for metadata-assisted synthetic scope.** See
+`PHASE6_CALIBRATION_REVIEW.md`. All four baseline errors are blocked by diagnostic
+answerability/localization guards, with zero failed transformation relations;
+do not claim automatic runtime detection. External pages remain deferred, runtime
+localization unverified, and held-out results unopened. Frozen source commit is
+`b457273fbd1565a585b92ddb291257aac1580d12`. Full CPU suite: 247 passed.
 
 ## Remaining phases
 
@@ -129,7 +133,7 @@ substitute for actual calibration/practice outputs or a committed evaluation fre
 | 3 Reading pipeline | Passed | Twenty verified development predictions, preserved error cases, successful partial resume and zero-call replay |
 | 4 Test operators | Construction gate Passed | Three guarded repeatable operators; 194 CPU tests; 52 valid development edits, eight skips; no follow-up model evidence |
 | 5 COVER engine | Passed for diagnostic development pilot | Eight genuine follow-ups, 66 passing relations, enforced budgets and independently reproduced zero-call replay |
-| 6 Calibration/freeze | In progress; Colab collection ready | Actual thirty-page calibration, reviewed practice output, threshold selection and source-commit-bound freeze pending |
+| 6 Calibration/freeze | Passed for synthetic diagnostic scope | Actual calibration/practice, selected threshold/budget, source commit and verified freeze artifacts |
 | 7 Final evaluation | Not started | Genuine held-out comparisons, raw counts, curves and failures |
 | 8 Product and QA | Not started | Unseen upload workflow, evidence display and model/error states |
 | 9 Submission | Not started | Public reproduction, final write-up/video and portal receipt |

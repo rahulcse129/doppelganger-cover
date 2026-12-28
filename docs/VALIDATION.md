@@ -308,3 +308,25 @@ The repository has no source commit yet. Actual calibration/practice outputs,
 independent evidence review, scored operating-point selection and source-commit
 freeze remain G6 requirements. Held-out outputs were not opened and no GPU/model
 was loaded locally. See `PHASE6.md` and `PHASE6_VALIDATION.json`.
+
+## Phase 6 actual calibration and freeze
+
+Uploaded archive SHA256:
+`26c96e1623c497a931cd8957b509507f6cfb97e879aa87d71e2a187b53253f84`.
+Trusted review verifies source/config/assets, model review/runtime, reservations,
+cache envelopes, exact decoded edit/mask pixels, every document's selection and
+cost, practice and zero-call replay. Accounted for thirty baselines, 54 follow-ups,
+one practice and one warm-up. All 462 collection relations pass; no errors or
+overruns. Replay has 85 cache hits with no model load. Uploaded code was not run.
+
+Prespecified calibration-only selection chooses one follow-up/50s and threshold
+0.25: 228/270 accepted, zero observed accepted errors; 27/255 correct answerable
+originals withheld. All four original errors are blocked by diagnostic metadata,
+with zero failed relations. Do not claim runtime detection or held-out gains.
+
+Full regression: 247 tests passed in 70.10s, with five freeze guards rerun after
+final guard changes. Final.yaml, final.policy.json and final.freeze.json bind
+source commit `b457273fbd1565a585b92ddb291257aac1580d12`. The final contract
+passes --require-frozen with no blockers and freeze source/artifact checks pass.
+Scope is synthetic diagnostic; unverified external pages count zero. Practice
+demonstrates safe unlocalized review only. No held-out inference was started.

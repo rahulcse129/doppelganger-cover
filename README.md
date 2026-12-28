@@ -5,12 +5,14 @@ COVER (Cost-Optimized Verification through Evidence Reuse) will select valid
 counterfactual tests within a follow-up inference budget, reuse each image read
 across fields, and release only original values allowed by a calibrated policy.
 
-**Current state: Phase 6 calibration setup ready; actual collection and freeze pending.**
-Use [phase6_colab.ipynb](notebooks/phase6_colab.ipynb) with T4 and the existing
-HF_TOKEN secret. Run seven cells individually and return the calibration evidence
-ZIP. It includes thirty calibration pages and a separate runtime practice page,
-with no truth values or held-out images. Allow roughly an hour plus loading.
-See [the Phase 6 guide](docs/PHASE6.md). No release threshold is chosen yet.
+**Current state: Phase 6 passed for the metadata-assisted synthetic experiment.**
+Reviewed thirty calibration pages and the separate live practice input, verified
+zero-call replay, and froze **one follow-up / 50 seconds / threshold 0.25**.
+Calibration coverage is 228/270 (84.44%) with zero observed accepted errors.
+Known metadata guards withhold all four original errors; passing transformations
+did not discover them. These are calibration scores, not held-out/runtime gains.
+See [the calibration review](docs/PHASE6_CALIBRATION_REVIEW.md) and
+[frozen configuration](configs/final.yaml). Phase 7 final evaluation is next.
 
 Phase 5 development pilot passed independent evidence review.
 Eight actual Patram follow-ups satisfy all 66 tested relations, with no budget

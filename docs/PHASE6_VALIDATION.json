@@ -1,9 +1,9 @@
 {
   "phase": 6,
-  "gate": "pending_actual_calibration_practice_review_selection_and_committed_freeze",
-  "cpu_tests_passed": 242,
-  "cpu_test_seconds": 74.45,
-  "new_tests": 10,
+  "gate": "passed_for_metadata_assisted_synthetic_scope",
+  "cpu_tests_passed": 247,
+  "cpu_test_seconds": 70.1,
+  "new_tests": 15,
   "actual_model_calls": 0,
   "calibration_pages": 30,
   "calibration_families": 3,
@@ -16,9 +16,9 @@
   "development_cost_source": "reviewed_phase5_eight_followups",
   "maximum_initial_reads": 92,
   "expected_initial_reads": "about 80",
-  "threshold_selected": false,
-  "final_yaml_issued": false,
-  "source_commit_frozen": false,
+  "threshold_selected": true,
+  "final_yaml_issued": true,
+  "source_commit_frozen": true,
   "implementation_sha256": {
     "src/metrics.py": "1b4b75d4ed4838704f011ba1f67a82f3a1873c7f8ae34613440b51e58506d036",
     "src/calibration.py": "ec934657161ad616b3a06606449ffb6461aeab871c8fec360cd5730c575d3fb4",
@@ -30,5 +30,17 @@
     "configs/calibration.manifest.json": "f883c5c72e1169bd376479d44f47cb2932742499363eb8e6be070fb92f79bd6a",
     "notebooks/phase6_colab.ipynb": "e332e6eb24c2d85ed7e55c29f89ec2fedb46144258a93bffdb055882a1b23b3a",
     "tests/test_calibration.py": "5fda14dce42c3b7d1ee6641db8f2042c3ee4c820c1fa822d9fc045875fb7049e"
-  }
+  },
+  "selected_threshold": 0.25,
+  "external_pages_in_frozen_experiment": 0,
+  "actual_uploaded_reads": 86,
+  "held_out_results_opened": false,
+  "selected_max_tests": 1,
+  "calibration_accepted": 228,
+  "source_commit": "b457273fbd1565a585b92ddb291257aac1580d12",
+  "selected_seconds_budget": 50,
+  "calibration_incorrect_accepted": 0,
+  "uploaded_archive_sha256": "26c96e1623c497a931cd8957b509507f6cfb97e879aa87d71e2a187b53253f84",
+  "calibration_fields": 270,
+  "freeze_verified": true
 }

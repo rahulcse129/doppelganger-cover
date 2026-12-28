@@ -1,5 +1,10 @@
 # Evaluation contract — draft, not results
 
+Phase 6 issued a **metadata-assisted synthetic** freeze in `configs/final.yaml`,
+with policy/commit/hash constraints in `configs/final.freeze.json`. Verify with
+`python -m scripts.freeze_evaluation --verify` before final runs. The original
+`configs/eval.yaml` remains the historical draft. See `PHASE6_CALIBRATION_REVIEW.md`.
+
 ## Hypotheses and comparisons
 
 At comparable accepted-field coverage and measured GPU cost, COVER is expected

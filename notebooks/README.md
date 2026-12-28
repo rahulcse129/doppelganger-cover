@@ -3,8 +3,9 @@
 Current work uses **phase6_colab.ipynb**: thirty calibration pages and one distinct
 practice page, no truth values or held-out pages. Run seven cells individually
 with T4 and HF_TOKEN Secrets; allow roughly an hour plus loading. Return
-`phase6-calibration-evidence.zip`. Threshold selection and freeze remain pending
-actual outputs and independent review. See `docs/PHASE6.md`.
+`phase6-calibration-evidence.zip`. The uploaded run has now passed review and its
+diagnostic freeze selects one follow-up/50s and threshold 0.25. See
+`docs/PHASE6_CALIBRATION_REVIEW.md`; new runs need their own checks.
 
 For the current COVER development pilot, use **phase5_colab.ipynb**. It embeds
 five fixed development sources, verified prior baseline outputs and explicitly

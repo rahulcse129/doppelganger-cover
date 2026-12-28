@@ -1,0 +1,8 @@
+{
+  "threshold": 0.25,
+  "threshold_source": "calibration",
+  "frozen": true,
+  "calibration_manifest_sha256": "eae1d21a3fd70192b06fec377385022df232f944226154896de1fd50112c8d1a",
+  "inference_identity_sha256": "f55e8e6ecac34b65b93e6793b3df22402a4240343579ae485fd788a5d1f3c6d5",
+  "risk_version": "heuristic.v1"
+}

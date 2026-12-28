@@ -18,3 +18,8 @@ predictions, source hashes, timings, relation traces, denominators and failures.
 Generated artifacts are ignored by default. Do not put illustrative contract
 examples here or report proposed targets as achieved metrics. Replay requires
 saved actual model outputs and must be clearly labelled historical.
+
+Phase 6 actual calibration is imported unchanged under
+`phase6-colab-import/26c96e1623c497a9/`. Review and operating-point sweep are in
+`docs/PHASE6_CALIBRATION_*.json`; issued freeze artifacts are `configs/final.*`.
+Raw outputs stay ignored. No held-out inference has been run by this workflow.

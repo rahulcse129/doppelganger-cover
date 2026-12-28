@@ -1,0 +1,105 @@
+contract_version: 1
+schema_id: invoice.single_line.v1
+seed: 20261225
+scope:
+  pages: 1
+  line_items: 1
+  currency: INR
+  input_formats:
+  - png
+  - jpeg
+  - pdf
+model:
+  model_id: bharatgenai/Patram1.5-7B
+  revision: 02bef1fe7f87ee19288aacca852a7314567e3d96
+  precision: 4bit
+  do_sample: false
+  frozen_weights: true
+  custom_code_reviewed: true
+dataset:
+  name: MorphBench-India
+  status: frozen
+  split_unit: template_family
+  counts:
+    development: 20
+    calibration: 30
+    held_out: 50
+    external: 0
+  family_assignments:
+    stacked_ledger: development
+    classic_items: development
+    supplier_sidebar: calibration
+    narrow_receipt: calibration
+    landscape_register: calibration
+    split_panels: held_out
+    footer_summary: held_out
+    boxed_nine_grid: held_out
+    summary_left: held_out
+    commercial_blocks: held_out
+  permitted_sources:
+  - synthetic
+  - public_licensed
+  - explicitly_permitted
+  forbidden_sources:
+  - real_aadhaar
+  - real_pan
+  - bank_records
+  - medical_records
+  external_license_verified: false
+scheduler:
+  max_tests: 1
+  max_estimated_seconds: 50.0
+  estimated_test_seconds: 50.0
+  epsilon: 1.0e-06
+  importance:
+    invoice_number: 1
+    invoice_date: 1
+    supplier: 1
+    quantity: 1
+    unit_rate: 1
+    subtotal: 1
+    tax_rate: 2
+    tax_amount: 2
+    total: 2
+  eligible_utility: 1
+  inapplicable_utility: 0
+policy:
+  risk_kind: heuristic
+  release_threshold: 0.25
+  threshold_source: calibration_only
+  frozen: true
+evaluation:
+  methods:
+  - vanilla
+  - self_check
+  - random
+  - fixed_order
+  - exhaustive
+  - cover
+  ablations:
+  - no_test_selective
+  - per_field
+  - no_adaptive_priority
+  metrics:
+  - normalized_exact_match
+  - coverage
+  - selective_risk
+  - silent_error_rate
+  - error_detection_recall
+  - false_rejection_rate
+  - absent_field_hallucination_rate
+  - valid_test_pass_rate
+  - invalid_test_rate
+  - latency_ms
+  - gpu_seconds
+  bootstrap_unit: document
+  bootstrap_samples: 2000
+  null_denominator: null
+  shared_candidate_pool: true
+  prohibit_test_tuning: true
+targets:
+  status: proposed_not_achieved
+  silent_error_relative_reduction: 0.5
+  coverage: 0.8
+  error_detection_recall: 0.8
+  gpu_seconds_reduction_vs_exhaustive: 0.4

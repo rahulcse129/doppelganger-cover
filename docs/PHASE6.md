@@ -1,9 +1,10 @@
 # Phase 6 — Calibration collection and evaluation freeze
 
-**In progress.** Calibration collection, metrics, candidate threshold/budget
-selection and the self-contained Colab notebook are implemented. The real
-calibration outputs, independent review, selected release policy and source-commit
-freeze are still required. No `configs/final.yaml` or calibrated policy is issued.
+**Passed for the metadata-assisted synthetic experiment.** Actual calibration and
+practice outputs were independently reviewed. The selected point is one follow-up,
+50 seconds and threshold 0.25. A committed-source freeze is issued in
+`configs/final.freeze.json`. See [the current review](PHASE6_CALIBRATION_REVIEW.md)
+for scores, reproduction and limitations. The instructions below reproduce collection.
 
 ## Run the actual calibration
 
@@ -51,8 +52,8 @@ guarantees or achieved targets.
 The collection runs the maximum budget without releasing answers. Lower-budget
 replay selects before consulting cached responses; missing selected responses
 cannot cause new inference. Threshold candidates use the same original-preserving
-decision routine. Actual calibration scoring and selection await reviewed outputs;
-development labels cannot choose the threshold.
+decision routine. The uploaded run was scored only after review;
+development labels did not choose the threshold.
 
 ## Metrics and comparison contract
 
@@ -83,7 +84,7 @@ actual baseline and selected records, immutable images/masks, budget journals,
 zero-call replay and the separate live practice record. Only then score against
 the frozen calibration labels, choose the operating point, verify metrics and
 bind a frozen policy/configuration to a source commit and all relevant hashes.
-The repository currently has no commits; that source-commit step remains pending.
+The issued freeze binds source commit `b457273fbd1565a585b92ddb291257aac1580d12`.
 
 Keep held-out predictions unopened until the freeze exists. External public pages
 remain unverified and cannot be counted in a synthetic experiment. Any synthetic
@@ -101,4 +102,4 @@ python -m pytest -q
 
 The builder can restore the fixed thirty-one assets from the tracked notebook on
 a clean checkout. Historical reader/operator/engine source fingerprints are
-unchanged. Final calibration review and freeze artifacts remain pending real data.
+unchanged. The uploaded run's review and freeze are now recorded separately.
