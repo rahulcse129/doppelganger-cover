@@ -41,11 +41,15 @@ and zero-call replay support reproducibility.
 
 ## Demo Link
 
+https://doppelganger-cover-patram.talentedball256.chatgpt.site
+
 Use the public HTTPS URL after hosting app/. Do not use localhost or a file URL:
 those point to this computer and are not accessible to judges. The hosting ZIP is
 results/submission-site.zip; index.html is at the ZIP root.
 
 ## Repository URL / Source Code
+
+https://github.com/rahulcse129/doppelganger-cover
 
 Use a real repository URL if published. Otherwise upload the provided source ZIP
 in the Source Code field. No repository URL has been created by this workflow.

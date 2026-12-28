@@ -1,5 +1,8 @@
 # Doppelgänger + COVER
 
+[Public demo](https://doppelganger-cover-patram.talentedball256.chatgpt.site) ·
+[GitHub repository](https://github.com/rahulcse129/doppelganger-cover)
+
 A reliability firewall for single-page invoice extraction with **Patram 1.5**.
 COVER (Cost-Optimized Verification through Evidence Reuse) will select valid
 counterfactual tests within a follow-up inference budget, reuse each image read

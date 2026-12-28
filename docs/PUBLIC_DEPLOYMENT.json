@@ -1,0 +1,16 @@
+{
+  "demo_url": "https://doppelganger-cover-patram.talentedball256.chatgpt.site",
+  "audience": "public",
+  "provider": "cloudflare",
+  "project_id": "appgprj_6b327ca56e3c819194a140557e1fb54b",
+  "version_id": "appgprj_6b327ca56e3c819194a140557e1fb54b~appgver_794542f5107c8191968fab5be039f43e",
+  "deployment_id": "appgdep_6b327df19b8c8191b812da4acdd57d41",
+  "deployment_status": "succeeded",
+  "site_source_commit": "f568085713a47985c34894f0b6d0403de1f87c00",
+  "site_checkout": "site-deploy/doppelganger-cover",
+  "static_directory": "dist",
+  "repository_url": "https://github.com/rahulcse129/doppelganger-cover",
+  "repository_public": true,
+  "held_out_results": "pending",
+  "secrets_included": false
+}

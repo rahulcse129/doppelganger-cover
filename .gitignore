@@ -44,3 +44,6 @@ Thumbs.db
 
 # Local document rendering intermediates
 tmp/
+
+# Isolated Sites deployment checkout; never publish its local Git/runtime state.
+site-deploy/
