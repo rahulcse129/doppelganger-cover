@@ -291,3 +291,14 @@ do not fabricate repeated per-field reads. Lock all added method/scoring rules
 before final outputs, keep errors/native nulls and full denominators, and score
 locally only after provenance/replay checks. Descriptive curves cannot retune the
 frozen operating point. G7 remains pending real Colab outputs and final review.
+
+## D017 — Submission overview now; final results remain pending
+
+The user requested an approach/sample-results webpage for immediate submission
+preparation, to be updated after final evaluation. Build a standalone static page
+in app/ using actual accepted Phase 5 sample records/images and Phase 6 calibration
+receipts. Label replay, calibration and the metadata-assisted scope explicitly.
+Keep final held-out scores pending and provide an update command accepting only
+complete reviewed Phase 7 metrics with the matching protocol hash. Do not create
+a fake live upload/inference flow or imply a completed final benchmark. This is
+an authorized presentation increment, not completion of the live Phase 8 product.

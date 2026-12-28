@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Doppelgänger + COVER: budgeted evidence verification for Patram invoice extraction. Explore the approach, genuine recorded examples and calibration results.">
+  <meta name="theme-color" content="#153b35"><title>Doppelgänger + COVER — Evidence before confidence</title>
+  <link rel="stylesheet" href="styles.css"><script defer src="site-data.js"></script><script defer src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav wrap">
+  <a class="brand" href="#" aria-label="Doppelgänger and COVER home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i></span><span>Doppelgänger<span class="brand-plus"> + COVER</span></span></a>
+  <nav aria-label="Main navigation"><a href="#approach">Approach</a><a href="#evidence">Evidence demo</a><a href="#results">Results</a><a class="nav-cta" href="#evaluation">Evaluation status <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy"><p class="eyebrow"><span class="pulse-dot"></span> PATRAM 1.5 · INVOICE VERIFICATION</p>
+      <h1>Read the invoice.<br>Then <em>test the answer.</em></h1>
+      <p class="hero-description">A correct-looking extraction can still be wrong. We use controlled document edits to check whether Patram’s answers follow the evidence—and share each extra read across fields.</p>
+      <div class="hero-actions"><a class="button primary" href="#evidence">Explore recorded evidence <span aria-hidden="true">↗</span></a><a class="text-link" href="#approach">How it works <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-meta"><span>Frozen, budgeted verification</span><span>Original values preserved</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Recorded development example">
+      <div class="visual-top"><span class="tiny-square"></span> THE READER SEES A TEST COPY <span class="visual-code">01 / 03</span></div>
+      <div class="document-stack"><div class="paper-back"></div><div class="paper-front"><div class="paper-heading"><span>INVOICE</span><span class="paper-mark">↗</span></div><img id="hero-image" alt="Actual synthetic test invoice from the verified Patram pilot" src="assets/value_swap-test.png"><div class="paper-footer">FICTIONAL INVOICE · VERIFIED SAVED READ</div></div></div>
+      <div class="verification-note"><span class="check-icon" aria-hidden="true">✓</span><div><strong>Change evidence. Check the response.</strong><span>ValueSwap · EvidenceDrop · DistractorShift</span></div></div>
+      <span class="visual-caption">Actual synthetic sample. Recorded replay, not live inference.</span>
+    </div>
+  </section>
+  <div class="scope-band"><div class="wrap"><span class="tag">CURRENT EVIDENCE</span><p>Verified development pilot + synthetic calibration. <strong>Full held-out evaluation is pending.</strong></p><a href="#results">View the numbers <span aria-hidden="true">↗</span></a></div></div>
+
+  <section id="approach" class="section wrap">
+    <div class="section-heading"><div><p class="eyebrow muted">01 / THE APPROACH</p><h2>A small verification budget.<br>A visible evidence trail.</h2></div><p>We check reading faithfulness, not document authenticity. Counterfactual answers never replace the original extraction.</p></div>
+    <div class="steps"><article><span class="step-index">01</span><h3>Read once</h3><p>Patram extracts nine stated invoice fields. Raw text, normalized values and native nulls are retained.</p><span class="step-label">Original extraction</span></article><article><span class="step-index">02</span><h3>Build valid tests</h3><p>Doppelgänger changes localized evidence with dependency guards. Unknown regions and unsafe edits are skipped.</p><span class="step-label">Source stays immutable</span></article><article><span class="step-index">03</span><h3>Spend selectively</h3><p>COVER ranks eligible tests by risk, shared coverage and estimated cost. One image read checks multiple field relations.</p><span class="step-label">One shared response</span></article><article><span class="step-index">04</span><h3>Decide transparently</h3><p>Release the original value only when the frozen policy permits it. Otherwise route it to review or abstain.</p><span class="step-label">Accept · Review · Abstain</span></article></div>
+    <div class="budget-strip"><div><span class="small-label">FROZEN OPERATING POINT</span><strong>1 follow-up <span>/</span> 50s estimated admission budget</strong></div><p>Threshold <b>0.25</b> · Chosen on calibration only.<br>In-flight overruns are reported; this is not a response-time guarantee.</p></div>
+  </section>
+
+  <section id="evidence" class="evidence-section">
+    <div class="wrap section"><div class="section-heading"><div><p class="eyebrow muted">02 / INSIDE THE EVIDENCE</p><h2>Make a change.<br>Know what should change.</h2></div><p>Explore three genuine saved Patram responses from the five-page development pilot. No model runs in this webpage.</p></div>
+      <div class="operator-tabs" role="tablist" aria-label="Recorded operator examples"><button id="tab-value_swap" role="tab" aria-controls="sample-panel" aria-selected="true" data-operator="value_swap">01 <span>ValueSwap</span></button><button id="tab-evidence_drop" role="tab" aria-controls="sample-panel" aria-selected="false" tabindex="-1" data-operator="evidence_drop">02 <span>EvidenceDrop</span></button><button id="tab-distractor_shift" role="tab" aria-controls="sample-panel" aria-selected="false" tabindex="-1" data-operator="distractor_shift">03 <span>DistractorShift</span></button></div>
+      <div id="sample-panel" role="tabpanel" aria-labelledby="tab-value_swap"><div class="sample-intro"><div><span class="replay-badge">SAVED ACTUAL RESPONSE</span><h3 id="sample-title">Swap the invoice number</h3><p id="sample-description"></p></div><div class="sample-count"><strong id="relation-count">—</strong><span>applicable relations passed<br>on this recorded test</span></div></div>
+        <div class="sample-grid"><div class="image-panel"><div class="image-toolbar"><span>Original source</span><span class="pill neutral">Immutable</span></div><a id="original-link" href="assets/value_swap-original.png" target="_blank" rel="noopener"><img id="original-image" src="assets/value_swap-original.png" alt="Original synthetic invoice; open full size" loading="lazy"></a></div><div class="image-panel test-panel"><div class="image-toolbar"><span>Transformed test copy</span><span class="pill lime">Diagnostic</span></div><a id="test-link" href="assets/value_swap-test.png" target="_blank" rel="noopener"><img id="test-image" src="assets/value_swap-test.png" alt="Modified synthetic invoice used for this recorded test; open full size" loading="lazy"></a></div></div>
+        <p class="image-hint">Select either image to inspect it at full resolution.</p>
+        <div class="table-heading"><h4>Expected vs. observed</h4><span id="sample-latency"></span></div>
+        <div class="table-scroll"><table><caption class="sr-only">Actual field relations for the selected recorded test</caption><thead><tr><th>Field</th><th>Expected on test copy</th><th>Patram observed</th><th>Relation</th></tr></thead><tbody id="relations-body"></tbody></table></div>
+        <details class="raw-output"><summary>Inspect raw output & provenance <span aria-hidden="true">+</span></summary><pre id="raw-output"></pre><dl><dt>Actual response ID</dt><dd id="record-id"></dd><dt>Test ID</dt><dd id="test-id"></dd><dt>Original SHA-256</dt><dd id="source-sha"></dd></dl><button class="small-button" id="download-sample" type="button">Download this sample JSON ↓</button></details>
+      </div>
+      <p class="evidence-caveat"><strong>Agreement is evidence, not proof of correctness.</strong> These samples use generator-provided regions and answerability. Unseen runtime localization is not established.</p>
+    </div>
+  </section>
+
+  <section id="results" class="section wrap"><div class="section-heading"><div><p class="eyebrow muted">03 / WHAT WE CAN REPORT</p><h2>Measured so far.<br>With the boundaries attached.</h2></div><p>Thirty synthetic calibration invoices, three isolated template families. These are calibration results, not final held-out scores.</p></div>
+    <div class="metric-grid"><article class="metric-card featured"><span class="small-label">CALIBRATION COVERAGE</span><strong id="coverage">84.44<span>%</span></strong><p>228 / 270 fields accepted</p></article><article class="metric-card"><span class="small-label">OBSERVED ACCEPTED ERRORS</span><strong>0<span> / 228</span></strong><p>Calibration only. No guarantee of future risk.</p></article><article class="metric-card"><span class="small-label">PILOT RELATIONS</span><strong>66<span> / 66</span></strong><p>Passed across eight recorded follow-up reads.</p></article></div>
+    <div class="results-detail"><div class="decision-breakdown"><h3>The calibration decisions</h3><div class="decision-bar" role="img" aria-label="228 accepted, 31 review, 11 abstain out of 270 fields"><span class="bar-accept"></span><span class="bar-review"></span><span class="bar-abstain"></span></div><ul><li><i class="dot accept"></i>Accepted <b>228</b></li><li><i class="dot review"></i>Review <b>31</b></li><li><i class="dot abstain"></i>Abstain <b>11</b></li></ul><a class="text-link" href="evidence/calibration-review.json" target="_blank" rel="noopener">Inspect the calibration receipt ↗</a></div><aside class="limitation"><span class="small-label">A LIMITATION THAT MATTERS</span><h3>Why four errors were withheld</h3><p>Three ambiguous dates and one hallucinated supplier were blocked by known diagnostic answerability/localization guards—not failed transformations.</p><p>We cannot attribute those detections to COVER, or claim automated runtime error detection from these results.</p></aside></div>
+  </section>
+
+  <section id="evaluation" class="wrap evaluation-section"><div><p class="eyebrow">04 / THE NEXT RESULT</p><h2 id="heldout-title">Held-out evaluation.<br>Still pending.</h2><p id="heldout-description">The final protocol covers 50 invoices from five unseen template families, comparing vanilla, self-check, fixed-order, random, exhaustive and COVER. No verified final scores are available yet.</p><span id="heldout-status" class="pending-status"><i></i> AWAITING VERIFIED RESULTS</span></div><div class="protocol-card"><span class="small-label">LOCKED BEFORE HELD-OUT INFERENCE</span><dl><div><dt>Model</dt><dd>Patram 1.5 · 7B</dd></div><div><dt>Follow-up cap</dt><dd>1 read / 50s estimated</dd></div><div><dt>Release threshold</dt><dd>0.25</dd></div><div><dt>Final benchmark</dt><dd>50 synthetic invoices</dd></div><div><dt>Comparison methods</dt><dd>6</dd></div></dl><a href="evidence/freeze.json" target="_blank" rel="noopener">View the freeze record <span aria-hidden="true">↗</span></a></div></section>
+  <section class="wrap notes-section"><span class="small-label">REPRODUCIBILITY, NOT JUST A SCREENSHOT</span><p>Pinned model revision, immutable source hashes, actual raw outputs, relation traces, budget ledgers and zero-call replay. The demonstrated environment is a Tesla T4 with partial 4-bit quantization. External public-document evaluation and automatic localization remain unverified.</p><a class="text-link" href="evidence/pilot-review.json" target="_blank" rel="noopener">Development pilot receipt ↗</a></section>
+</main>
+<footer class="wrap"><a class="brand" href="#">Doppelgänger <span class="brand-plus">+ COVER</span></a><p>Evidence before confidence.<br><span>Submission overview · Synthetic diagnostic research</span></p><a href="#main">Back to top ↑</a></footer>
+<noscript><div class="noscript-note">Enable JavaScript to explore the recorded examples. Calibration counts and evaluation status remain readable above.</div></noscript>
+</body></html>

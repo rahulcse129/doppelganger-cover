@@ -1,0 +1,40 @@
+{
+  "artifact": "static_submission_overview",
+  "page": "app/index.html",
+  "actual_model_calls": 0,
+  "verified_recorded_samples": 3,
+  "public_sample_image_hashes_verified": 6,
+  "operator_relation_counts": {
+    "distractor_shift": 9,
+    "evidence_drop": 8,
+    "value_swap": 8
+  },
+  "evidence_drop_native_null_checks": 6,
+  "browser": "Chrome headless",
+  "viewports": [
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "height": 4551
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 5619
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "height": 5871
+    }
+  ],
+  "javascript_exceptions": [],
+  "keyboard_tabs_verified": true,
+  "invalid_operator_fallback_verified": true,
+  "held_out_status": "pending",
+  "invalid_heldout_update_rejected": true,
+  "calibration_labels_explicit": true,
+  "frozen_evaluation_changed": false,
+  "live_upload_or_inference_implemented": false,
+  "static_host_package": "results/submission-site.zip"
+}

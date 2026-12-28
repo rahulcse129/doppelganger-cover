@@ -1,0 +1,239 @@
+{
+  "phase": 6,
+  "collection_review": "passed",
+  "evidence_root": "results/phase6-colab-import/26c96e1623c497a9",
+  "run_tree_sha256": "46e940793c637100ad1e20a6cdf35daee8dd221ddd4e8acb6a61da7726cd0a50",
+  "source_sha256": "e966a651d8df947319931b0b88ee6445f097344c08c53a38e425491838f11d13",
+  "manifest_sha256": "f883c5c72e1169bd376479d44f47cb2932742499363eb8e6be070fb92f79bd6a",
+  "labels_sha256": "84bce4d05313bf21f9295813896c5b7c13264d27b8b7153e9ea58622f89fff45",
+  "settings_sha256": "7c4057d70830e11d54391b0e65cd0e0e225f8ae8a0a98e2c49c447c4a9144426",
+  "inference_identity_sha256": "f55e8e6ecac34b65b93e6793b3df22402a4240343579ae485fd788a5d1f3c6d5",
+  "documents": 30,
+  "practice_verified": true,
+  "practice_scope": "live runtime with unknown localization; review/abstain only",
+  "baseline_reads": 30,
+  "followup_reads": 54,
+  "practice_reads": 1,
+  "warmup_reads": 1,
+  "baseline_seconds": 1296.782641299001,
+  "followup_seconds": 2271.5992488859993,
+  "zero_call_replay_verified": true,
+  "png_encoding_variants": 78,
+  "relation_outcomes": {
+    "pass": 462
+  },
+  "selection": {
+    "status": "selected",
+    "selected": {
+      "max_tests": 1,
+      "threshold": 0.25,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    "coverage_target_met": true,
+    "threshold_source": "calibration_only",
+    "empirical_risk_cap": 0.02,
+    "statistical_guarantee": false,
+    "document_bootstrap": {
+      "unit": "document",
+      "samples": 2000,
+      "seed": 20261225,
+      "confidence": 0.95,
+      "intervals": {
+        "normalized_exact_match": {
+          "low": 0.9703703703703703,
+          "high": 0.9962962962962963,
+          "defined_samples": 2000
+        },
+        "coverage": {
+          "low": 0.7407407407407407,
+          "high": 0.937037037037037,
+          "defined_samples": 2000
+        },
+        "selective_risk": {
+          "low": 0.0,
+          "high": 0.0,
+          "defined_samples": 2000
+        },
+        "silent_error_rate": {
+          "low": 0.0,
+          "high": 0.0,
+          "defined_samples": 2000
+        },
+        "error_detection_recall": {
+          "low": 1.0,
+          "high": 1.0,
+          "defined_samples": 1968
+        },
+        "false_rejection_rate": {
+          "low": 0.0,
+          "high": 0.2125984251968504,
+          "defined_samples": 2000
+        },
+        "absent_field_hallucination_rate": {
+          "low": 0.0,
+          "high": 0.3,
+          "defined_samples": 1999
+        },
+        "valid_test_pass_rate": {
+          "low": 1.0,
+          "high": 1.0,
+          "defined_samples": 2000
+        },
+        "invalid_test_rate": {
+          "low": 0.0,
+          "high": 0.0,
+          "defined_samples": 2000
+        }
+      },
+      "limitation": "Descriptive document bootstrap; only three calibration families, not an independence guarantee"
+    }
+  },
+  "held_out_outputs_read": false,
+  "review_new_model_calls": 0,
+  "preserved_baseline_failures": [
+    {
+      "document_id": "mbi-ba377bd6a95813bd87c19d6b",
+      "field_id": "invoice_date",
+      "expected": null,
+      "predicted": "2026-04-03",
+      "answerability": "ambiguous",
+      "status": "review",
+      "released_value": null,
+      "failed_relations": 0,
+      "reasons": [
+        "HEURISTIC_NOT_A_PROBABILITY",
+        "EVIDENCE_NOT_SUPPORTED",
+        "SUPPORTED_PASSING_EVIDENCE_REQUIRED"
+      ]
+    },
+    {
+      "document_id": "mbi-b15d9497d99c0bfafd285e42",
+      "field_id": "invoice_date",
+      "expected": null,
+      "predicted": "2026-04-03",
+      "answerability": "ambiguous",
+      "status": "review",
+      "released_value": null,
+      "failed_relations": 0,
+      "reasons": [
+        "HEURISTIC_NOT_A_PROBABILITY",
+        "EVIDENCE_NOT_SUPPORTED",
+        "SUPPORTED_PASSING_EVIDENCE_REQUIRED"
+      ]
+    },
+    {
+      "document_id": "mbi-8e10330e773aaf0b6c551e48",
+      "field_id": "invoice_date",
+      "expected": null,
+      "predicted": "2026-04-03",
+      "answerability": "ambiguous",
+      "status": "review",
+      "released_value": null,
+      "failed_relations": 0,
+      "reasons": [
+        "HEURISTIC_NOT_A_PROBABILITY",
+        "EVIDENCE_NOT_SUPPORTED",
+        "SUPPORTED_PASSING_EVIDENCE_REQUIRED"
+      ]
+    },
+    {
+      "document_id": "mbi-a9b98d5d54aac210a9f27497",
+      "field_id": "supplier",
+      "expected": null,
+      "predicted": "Vikreta",
+      "answerability": "absent",
+      "status": "review",
+      "released_value": null,
+      "failed_relations": 0,
+      "reasons": [
+        "HEURISTIC_NOT_A_PROBABILITY",
+        "LOCALIZATION_UNVERIFIED",
+        "EVIDENCE_NOT_SUPPORTED",
+        "SUPPORTED_PASSING_EVIDENCE_REQUIRED"
+      ]
+    }
+  ],
+  "scope": "metadata_assisted_synthetic_only",
+  "final_freeze_issued": false
+}

@@ -1,0 +1,74 @@
+{
+  "phase": 5,
+  "gate": "passed_for_metadata_assisted_development_pilot",
+  "documents": 5,
+  "followup_records": 8,
+  "warmup_records": 1,
+  "source_and_assets_match": true,
+  "construction_decoded_pixels_and_masks_match": true,
+  "cross_platform_png_encoding_variants": 11,
+  "deterministic_selection_and_decisions": true,
+  "budget_enforcement_verified": true,
+  "historical_followup_seconds": 350.2329033169999,
+  "median_followup_seconds": 43.85389962299996,
+  "min_followup_seconds": 41.290766275000124,
+  "max_followup_seconds": 47.07112454000003,
+  "warmup_seconds": 43.14717501000018,
+  "load_download_seconds": 210.04426868799987,
+  "peak_allocated_gib": 9.821838855743408,
+  "peak_reserved_gib": 11.24609375,
+  "actual_overrun_documents": 0,
+  "per_document": [
+    {
+      "document_id": "mbi-9465bdbd3240902d3456aba5",
+      "profile": "complete",
+      "selected_reads": 2,
+      "estimated_seconds": 100.0,
+      "measured_seconds": 88.8074539459999,
+      "stop_reason": "MAX_TESTS_REACHED"
+    },
+    {
+      "document_id": "mbi-2b0a860c9cceb45bf7ddb318",
+      "profile": "repeated_total",
+      "selected_reads": 2,
+      "estimated_seconds": 100.0,
+      "measured_seconds": 86.46996979500022,
+      "stop_reason": "MAX_TESTS_REACHED"
+    },
+    {
+      "document_id": "mbi-df1c76522869597c113db52c",
+      "profile": "absent_supplier",
+      "selected_reads": 2,
+      "estimated_seconds": 100.0,
+      "measured_seconds": 87.24768032999987,
+      "stop_reason": "CANDIDATES_EXHAUSTED"
+    },
+    {
+      "document_id": "mbi-83c1003e4fa5ddbae9987f28",
+      "profile": "ambiguous_date",
+      "selected_reads": 2,
+      "estimated_seconds": 100.0,
+      "measured_seconds": 87.70779924599992,
+      "stop_reason": "MAX_TESTS_REACHED"
+    },
+    {
+      "document_id": "mbi-15d1394b9a5cbc3923246a8d",
+      "profile": "mild_scan",
+      "selected_reads": 0,
+      "estimated_seconds": 0.0,
+      "measured_seconds": 0.0,
+      "stop_reason": "NO_ELIGIBLE_TEST"
+    }
+  ],
+  "relation_outcomes": {
+    "pass": 66
+  },
+  "statuses": {
+    "review": 43,
+    "abstain": 2
+  },
+  "review_new_model_calls": 0,
+  "runtime_localization_verified": false,
+  "release_policy_calibrated": false,
+  "reliability_gain_established": false
+}

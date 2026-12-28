@@ -150,7 +150,7 @@ achievement is claimed until actual outputs pass review. See `PHASE7.md`.
 | 5 COVER engine | Passed for diagnostic development pilot | Eight genuine follow-ups, 66 passing relations, enforced budgets and independently reproduced zero-call replay |
 | 6 Calibration/freeze | Passed for synthetic diagnostic scope | Actual calibration/practice, selected threshold/budget, source commit and verified freeze artifacts |
 | 7 Final evaluation | In progress; Colab collection ready | Genuine held-out comparisons, raw counts, curves, uncertainty and failure review pending |
-| 8 Product and QA | Not started | Unseen upload workflow, evidence display and model/error states |
+| 8 Product and QA | Submission overview implemented; live product pending | User-authorized static page shows genuine replay/calibration and pending held-out status; unseen upload/model/error workflows remain unimplemented |
 | 9 Submission | Not started | Public reproduction, final write-up/video and portal receipt |
 
 No mocked output counts as successful inference or evaluation. Do not move later

@@ -5,6 +5,11 @@ COVER (Cost-Optimized Verification through Evidence Reuse) will select valid
 counterfactual tests within a follow-up inference budget, reuse each image read
 across fields, and release only original values allowed by a calibrated policy.
 
+A [submission overview webpage](app/index.html) now explains the approach and
+shows genuine recorded examples plus clearly labelled calibration results.
+Held-out results remain pending. Open the file directly, or serve app/ using
+`python -m http.server 8765 --bind 127.0.0.1 --directory app`.
+
 **Current state: Phase 7 held-out collection setup ready; actual results pending.**
 Use [phase7_colab.ipynb](notebooks/phase7_colab.ipynb) with the frozen T4/Python
 environment and HF_TOKEN secret. Run seven cells individually and return the
