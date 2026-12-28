@@ -1,0 +1,78 @@
+{
+  "scope": "metadata_assisted_development_pilot",
+  "count": 5,
+  "dataset_sha256": "2092e58bda2b3b767c20d2ce437abecef2c68bbdcfd8961674b2709329a8ebdd",
+  "baseline_archive_sha256": "999c6b59989e500bbff7e31ba5e200541a24ba7b5fef594cd9b0b3175be30c12",
+  "documents": [
+    {
+      "document_id": "mbi-9465bdbd3240902d3456aba5",
+      "split": "development",
+      "template_family": "classic_items",
+      "profile": "complete",
+      "original_sha256": "bc451f09d125b9c4a6480a95e6dd41105c34eb453777c502bd324d43446bd581",
+      "baseline_record_id": "51af6bbb-4940-4737-b41e-f87c8e586ef3",
+      "image_path": "images/mbi-9465bdbd3240902d3456aba5.png",
+      "image_sha256": "bc451f09d125b9c4a6480a95e6dd41105c34eb453777c502bd324d43446bd581",
+      "baseline_path": "baseline/mbi-9465bdbd3240902d3456aba5.json",
+      "baseline_sha256": "122bd857874ef6ab0309247d92386ff225db30551d88f948b7081255632d2e3f",
+      "evidence_path": "evidence/mbi-9465bdbd3240902d3456aba5.json",
+      "evidence_sha256": "0643af34cc8f44d6774d1437bba0c93e0a23ae959d70ae9c63cef15bc70dd94e"
+    },
+    {
+      "document_id": "mbi-2b0a860c9cceb45bf7ddb318",
+      "split": "development",
+      "template_family": "stacked_ledger",
+      "profile": "repeated_total",
+      "original_sha256": "95c1d3a50bcfbd1ca7580fe84bbdf1f0c7b56ef6f124f2ff7a842d4c721680f9",
+      "baseline_record_id": "ea6258b0-2ba9-455e-be26-9a3928f6485e",
+      "image_path": "images/mbi-2b0a860c9cceb45bf7ddb318.png",
+      "image_sha256": "95c1d3a50bcfbd1ca7580fe84bbdf1f0c7b56ef6f124f2ff7a842d4c721680f9",
+      "baseline_path": "baseline/mbi-2b0a860c9cceb45bf7ddb318.json",
+      "baseline_sha256": "3c13f57637b33bff2381caf22a117f58fd94e74700b23e47a9da682e50714c26",
+      "evidence_path": "evidence/mbi-2b0a860c9cceb45bf7ddb318.json",
+      "evidence_sha256": "f6f420c2864acb8ba04632b47b16d66d2b39393d9b47d3094506b5963b8391ef"
+    },
+    {
+      "document_id": "mbi-df1c76522869597c113db52c",
+      "split": "development",
+      "template_family": "classic_items",
+      "profile": "absent_supplier",
+      "original_sha256": "bc17046f72d6f02005914f8649edf35ef8dca3cc863914217da37d09ab4c0356",
+      "baseline_record_id": "9f6440db-92cc-4db0-93d9-0d9b2a93cec3",
+      "image_path": "images/mbi-df1c76522869597c113db52c.png",
+      "image_sha256": "bc17046f72d6f02005914f8649edf35ef8dca3cc863914217da37d09ab4c0356",
+      "baseline_path": "baseline/mbi-df1c76522869597c113db52c.json",
+      "baseline_sha256": "fdb9dd765eead1a294e3c985caa38abe8224c5482f1077e0d36b982807dd6c9e",
+      "evidence_path": "evidence/mbi-df1c76522869597c113db52c.json",
+      "evidence_sha256": "94efd54da03c71e00b690142ac255a43f4f82afa3532a331c9d2672f946a1824"
+    },
+    {
+      "document_id": "mbi-83c1003e4fa5ddbae9987f28",
+      "split": "development",
+      "template_family": "stacked_ledger",
+      "profile": "ambiguous_date",
+      "original_sha256": "2dfce6e2a4fd71a531c62f4c8002bc5a216e15294fbfd0d113531c0db73096b6",
+      "baseline_record_id": "cdfbe86e-d261-494f-9354-a9483bc6b837",
+      "image_path": "images/mbi-83c1003e4fa5ddbae9987f28.png",
+      "image_sha256": "2dfce6e2a4fd71a531c62f4c8002bc5a216e15294fbfd0d113531c0db73096b6",
+      "baseline_path": "baseline/mbi-83c1003e4fa5ddbae9987f28.json",
+      "baseline_sha256": "2522bc83dea79328547c2a5678da7e55d042fdabee85a58ccb541a47b644e3a6",
+      "evidence_path": "evidence/mbi-83c1003e4fa5ddbae9987f28.json",
+      "evidence_sha256": "078057eae289146fc7f2a1e513889e7a2430091eac500340813b75072e4a94b2"
+    },
+    {
+      "document_id": "mbi-15d1394b9a5cbc3923246a8d",
+      "split": "development",
+      "template_family": "classic_items",
+      "profile": "mild_scan",
+      "original_sha256": "b49701ddcdd6c4dfffc2accbfa07d03955d97f849c5cfc91405cc9cf16791d7d",
+      "baseline_record_id": "60d4b750-fe25-41d2-9ff4-b6fb1bf9542f",
+      "image_path": "images/mbi-15d1394b9a5cbc3923246a8d.png",
+      "image_sha256": "b49701ddcdd6c4dfffc2accbfa07d03955d97f849c5cfc91405cc9cf16791d7d",
+      "baseline_path": "baseline/mbi-15d1394b9a5cbc3923246a8d.json",
+      "baseline_sha256": "da9dc031a3859e0f5c8907d1655f22cdc9108407b6ba80e3333397115bee7e01",
+      "evidence_path": "evidence/mbi-15d1394b9a5cbc3923246a8d.json",
+      "evidence_sha256": "c72ad80b99d67f052f51c70e556e92a585af692f957c968a339890007102a6e8"
+    }
+  ]
+}

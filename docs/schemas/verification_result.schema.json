@@ -1,0 +1,551 @@
+{
+  "$defs": {
+    "Answerability": {
+      "enum": [
+        "supported",
+        "absent",
+        "illegible",
+        "ambiguous",
+        "unknown"
+      ],
+      "title": "Answerability",
+      "type": "string"
+    },
+    "ErrorCode": {
+      "enum": [
+        "INVALID_FILE",
+        "NO_GPU",
+        "MODEL_LOAD_FAILED",
+        "INVALID_JSON",
+        "NO_ELIGIBLE_TEST",
+        "BUDGET_EXHAUSTED",
+        "TIMEOUT"
+      ],
+      "title": "ErrorCode",
+      "type": "string"
+    },
+    "FieldDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "raw_value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Value"
+        },
+        "normalized_value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Normalized Value"
+        },
+        "answerability": {
+          "$ref": "#/$defs/Answerability"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Region"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "risk": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Risk"
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "reasons": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Reasons",
+          "type": "array"
+        },
+        "test_ids": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Test Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "raw_value",
+        "normalized_value",
+        "answerability",
+        "region",
+        "risk",
+        "status",
+        "reasons",
+        "test_ids"
+      ],
+      "title": "FieldDecision",
+      "type": "object"
+    },
+    "FieldId": {
+      "enum": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "title": "FieldId",
+      "type": "string"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "live",
+            "replay"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "model_id": {
+          "const": "bharatgenai/Patram1.5-7B",
+          "title": "Model Id",
+          "type": "string"
+        },
+        "model_revision": {
+          "pattern": "^[0-9a-f]{40}$",
+          "title": "Model Revision",
+          "type": "string"
+        },
+        "precision": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Precision",
+          "type": "string"
+        },
+        "prompt_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Prompt Id",
+          "type": "string"
+        },
+        "prompt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Prompt Sha256",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        },
+        "source_record_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Record Id"
+        }
+      },
+      "required": [
+        "mode",
+        "model_id",
+        "model_revision",
+        "precision",
+        "prompt_id",
+        "prompt_sha256",
+        "config_sha256"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Region": {
+      "additionalProperties": false,
+      "description": "Pixel rectangle on page 1, origin at top left, end exclusive.",
+      "properties": {
+        "page": {
+          "const": 1,
+          "default": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "x0": {
+          "minimum": 0,
+          "title": "X0",
+          "type": "integer"
+        },
+        "y0": {
+          "minimum": 0,
+          "title": "Y0",
+          "type": "integer"
+        },
+        "x1": {
+          "exclusiveMinimum": 0,
+          "title": "X1",
+          "type": "integer"
+        },
+        "y1": {
+          "exclusiveMinimum": 0,
+          "title": "Y1",
+          "type": "integer"
+        },
+        "source": {
+          "enum": [
+            "patram_proposal",
+            "validated_localizer",
+            "synthetic_diagnostic"
+          ],
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "x0",
+        "y0",
+        "x1",
+        "y1",
+        "source"
+      ],
+      "title": "Region",
+      "type": "object"
+    },
+    "Relation": {
+      "additionalProperties": false,
+      "properties": {
+        "field_id": {
+          "$ref": "#/$defs/FieldId"
+        },
+        "kind": {
+          "enum": [
+            "equals_replacement",
+            "equals_baseline",
+            "is_null"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "expected_value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Expected Value"
+        },
+        "observed_value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Observed Value"
+        },
+        "outcome": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_evaluated"
+          ],
+          "title": "Outcome",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_id",
+        "kind",
+        "expected_value",
+        "observed_value",
+        "outcome"
+      ],
+      "title": "Relation",
+      "type": "object"
+    },
+    "Status": {
+      "enum": [
+        "accepted",
+        "review",
+        "abstain"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "TestRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "test_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Test Id",
+          "type": "string"
+        },
+        "operator": {
+          "enum": [
+            "value_swap",
+            "evidence_drop",
+            "distractor_shift",
+            "scan_stress"
+          ],
+          "title": "Operator",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Parameters",
+          "type": "object"
+        },
+        "original_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Original Sha256",
+          "type": "string"
+        },
+        "transformed_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Transformed Sha256",
+          "type": "string"
+        },
+        "validity": {
+          "enum": [
+            "valid",
+            "invalid",
+            "ineligible"
+          ],
+          "title": "Validity",
+          "type": "string"
+        },
+        "validity_reason": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Validity Reason",
+          "type": "string"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Region"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relations": {
+          "items": {
+            "$ref": "#/$defs/Relation"
+          },
+          "title": "Relations",
+          "type": "array"
+        },
+        "estimated_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Estimated Seconds",
+          "type": "number"
+        },
+        "latency_ms": {
+          "minimum": 0,
+          "title": "Latency Ms",
+          "type": "number"
+        },
+        "inference_record_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Inference Record Id"
+        }
+      },
+      "required": [
+        "test_id",
+        "operator",
+        "parameters",
+        "original_sha256",
+        "transformed_sha256",
+        "validity",
+        "validity_reason",
+        "region",
+        "relations",
+        "estimated_seconds",
+        "latency_ms",
+        "inference_record_id"
+      ],
+      "title": "TestRecord",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_id": {
+      "const": "invoice.single_line.v1",
+      "default": "invoice.single_line.v1",
+      "title": "Schema Id",
+      "type": "string"
+    },
+    "document_id": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "original_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Original Sha256",
+      "type": "string"
+    },
+    "template_family": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Template Family"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "calibration",
+        "held_out",
+        "external",
+        "unseen"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "evidence_mode": {
+      "enum": [
+        "runtime",
+        "metadata_assisted_diagnostic"
+      ],
+      "title": "Evidence Mode",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "raw_output": {
+      "title": "Raw Output",
+      "type": "string"
+    },
+    "fields": {
+      "additionalProperties": {
+        "$ref": "#/$defs/FieldDecision"
+      },
+      "propertyNames": {
+        "$ref": "#/$defs/FieldId"
+      },
+      "title": "Fields",
+      "type": "object"
+    },
+    "tests": {
+      "items": {
+        "$ref": "#/$defs/TestRecord"
+      },
+      "title": "Tests",
+      "type": "array"
+    },
+    "skip_reasons": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Skip Reasons",
+      "type": "array"
+    },
+    "errors": {
+      "items": {
+        "$ref": "#/$defs/ErrorCode"
+      },
+      "title": "Errors",
+      "type": "array"
+    },
+    "latency_ms": {
+      "minimum": 0,
+      "title": "Latency Ms",
+      "type": "number"
+    }
+  },
+  "required": [
+    "document_id",
+    "original_sha256",
+    "template_family",
+    "split",
+    "evidence_mode",
+    "provenance",
+    "raw_output",
+    "fields",
+    "tests",
+    "skip_reasons",
+    "errors",
+    "latency_ms"
+  ],
+  "title": "VerificationResult",
+  "type": "object"
+}

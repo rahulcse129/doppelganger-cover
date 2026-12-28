@@ -1,0 +1,13 @@
+{
+  "phase": 5,
+  "scope": "metadata_assisted_development_pilot",
+  "max_tests": 2,
+  "max_estimated_seconds": 100.0,
+  "estimated_test_seconds": 50.0,
+  "cost_estimate_source": "provisional margin above Phase 3 original median 40.0997s; transformed cost unmeasured",
+  "release_threshold": null,
+  "risk_version": "heuristic.v1",
+  "warmup_calls_per_new_load": 1,
+  "baseline_mode": "verified_phase3_reuse",
+  "final_evaluation_frozen": false
+}

@@ -1,0 +1,3320 @@
+{
+  "points": [
+    {
+      "max_tests": 0,
+      "threshold": 0.0,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.05,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.1,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.125,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.15,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.2,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.25,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.3,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.4,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.5,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.6,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 0.75,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 0,
+      "threshold": 1.0,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 0,
+          "followup_milliseconds": 0.0,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.0,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.05,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.1,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.125,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.15,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.2,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.25,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.3,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.4,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.5,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.6,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 0.75,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 1,
+      "threshold": 1.0,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 234,
+          "evaluated_relations": 234,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 27,
+          "followup_milliseconds": 1149974.0178930005,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 234,
+            "denominator": 234,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.0,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.05,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.1,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 0,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 255,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 255,
+            "denominator": 255,
+            "value": 1.0
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.125,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 183,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 72,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 183,
+            "denominator": 270,
+            "value": 0.6777777777777778
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 183,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 72,
+            "denominator": 255,
+            "value": 0.2823529411764706
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.15,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 183,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 72,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 183,
+            "denominator": 270,
+            "value": 0.6777777777777778
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 183,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 72,
+            "denominator": 255,
+            "value": 0.2823529411764706
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.2,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 183,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 72,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 183,
+            "denominator": 270,
+            "value": 0.6777777777777778
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 183,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 72,
+            "denominator": 255,
+            "value": 0.2823529411764706
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.25,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.3,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.4,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.5,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.6,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 0.75,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    },
+    {
+      "max_tests": 2,
+      "threshold": 1.0,
+      "summary": {
+        "counts": {
+          "documents": 30,
+          "fields": 270,
+          "parse_failures": 0,
+          "native_null_fields": 11,
+          "normalization_error_fields": 0,
+          "correct_original": 266,
+          "incorrect_original": 4,
+          "accepted": 228,
+          "incorrect_accepted": 0,
+          "flagged_errors": 4,
+          "correct_answerable_original": 255,
+          "false_rejections": 27,
+          "native_null_misses": 0,
+          "normalization_null_misses": 0,
+          "ambiguous_fields": 3,
+          "illegible_fields": 0,
+          "passed_relations": 462,
+          "evaluated_relations": 462,
+          "not_evaluated_relations": 0,
+          "candidate_tests": 90,
+          "constructed_tests": 78,
+          "invalid_tests": 0,
+          "ineligible_tests": 12,
+          "followup_reads": 54,
+          "followup_milliseconds": 2271599.2488859985,
+          "baseline_milliseconds": 1296782.6412990007,
+          "absent_fields": 12,
+          "absent_hallucinations": 1
+        },
+        "metrics": {
+          "normalized_exact_match": {
+            "numerator": 266,
+            "denominator": 270,
+            "value": 0.9851851851851852
+          },
+          "coverage": {
+            "numerator": 228,
+            "denominator": 270,
+            "value": 0.8444444444444444
+          },
+          "selective_risk": {
+            "numerator": 0,
+            "denominator": 228,
+            "value": 0.0
+          },
+          "silent_error_rate": {
+            "numerator": 0,
+            "denominator": 270,
+            "value": 0.0
+          },
+          "error_detection_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "false_rejection_rate": {
+            "numerator": 27,
+            "denominator": 255,
+            "value": 0.10588235294117647
+          },
+          "absent_field_hallucination_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "valid_test_pass_rate": {
+            "numerator": 462,
+            "denominator": 462,
+            "value": 1.0
+          },
+          "invalid_test_rate": {
+            "numerator": 0,
+            "denominator": 78,
+            "value": 0.0
+          }
+        },
+        "absent_predictions_complete": true,
+        "cost_kind": "reader_wall_time_not_gpu_kernel_time",
+        "native_null_misses_reported_separately": true
+      }
+    }
+  ],
+  "selection_rule": "Among risk-feasible points meeting coverage target choose least measured cost, then greater coverage, then lower threshold and max_tests; if no coverage-feasible point maximize coverage under the risk cap with the same remaining ties; if none risk-feasible do not freeze"
+}

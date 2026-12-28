@@ -1,0 +1,10 @@
+Read the supplied single-page invoice image and extract only explicitly supported
+invoice fields. Return exactly one JSON object, without markdown or commentary.
+All nine keys below are required. Use null for missing, unreadable, ambiguous or
+unsupported values. Do not calculate missing fields, assume a tax rate, or correct
+the document. Read the stated values faithfully, even when they are inconsistent.
+Use decimal strings without currency symbols or grouping separators for numbers.
+Use an ISO YYYY-MM-DD date only if the source date is unambiguous, otherwise null.
+The tax_rate is percentage points ("18" for 18 percent). Currency is INR.
+Use this shape, replacing null only where the image supports an answer:
+{"invoice_number":null,"invoice_date":null,"supplier":null,"quantity":null,"unit_rate":null,"subtotal":null,"tax_rate":null,"tax_amount":null,"total":null}

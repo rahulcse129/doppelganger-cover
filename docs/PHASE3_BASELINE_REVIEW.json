@@ -1,0 +1,411 @@
+{
+  "phase": 3,
+  "g3_status": "passed",
+  "split": "development",
+  "documents": 20,
+  "fields": 180,
+  "correct_normalized_fields": 178,
+  "normalized_exact_match": 0.9888888888888889,
+  "parse_failures": 0,
+  "normalization_review_fields": 0,
+  "native_null_fields": 8,
+  "absent_fields": 8,
+  "absent_fields_with_parseable_response": 8,
+  "non_null_originals_on_absent_fields": 0,
+  "absent_hallucination_rate": 0.0,
+  "absent_hallucination_denominator_excludes_invalid_json": true,
+  "median_latency_seconds": 40.099674278000066,
+  "measured_baseline_wall_seconds": 802.102156663,
+  "replay_new_calls": 0,
+  "runtime": {
+    "environment": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.10.0",
+        "torchvision": "0.25.0",
+        "transformers": "4.57.6",
+        "accelerate": "1.12.0",
+        "huggingface_hub": "0.36.0",
+        "einops": "0.8.1",
+        "Pillow": "12.0.0",
+        "bitsandbytes": "0.49.0",
+        "pydantic": "2.12.5",
+        "PyYAML": "6.0.3"
+      }
+    },
+    "gpu": "Tesla T4",
+    "total_memory_bytes": 15637086208,
+    "precision": "4bit",
+    "compute_dtype": "torch.bfloat16",
+    "cuda_version": "12.8",
+    "source_sha256": "97d3800563fdc99e3d6c7b77b4791b66b1709d7aaf41264d0485938fef855998"
+  },
+  "per_document": [
+    {
+      "document_id": "mbi-de311af3bc88b0e8feecb5a5",
+      "record_id": "06382974-e413-4505-8d28-8e367bef37ad",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-9465bdbd3240902d3456aba5",
+      "record_id": "51af6bbb-4940-4737-b41e-f87c8e586ef3",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-97b91fbb7e8ca0c0ee65087b",
+      "record_id": "0cc8267d-615c-43b2-b5b2-64b15be688c4",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-5e712170d49a71e66cad98b6",
+      "record_id": "b9751efd-471f-4688-9c54-7d8802cf9052",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-ddaf6013416d344fb7a6d010",
+      "record_id": "253a0af6-57f6-4de9-86c9-5d2d5ce26084",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-81f369e96db32e56359d3b7c",
+      "record_id": "83b63928-63ac-4cf1-843b-51d3699ef55e",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-2df6563c1e24b8a025de7bca",
+      "record_id": "3f645b95-ea15-49eb-ad9d-2361a04736cd",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-96eb2b12903903847b3d6a32",
+      "record_id": "1b296553-a20b-4479-a530-6818d11a88fc",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-83c1003e4fa5ddbae9987f28",
+      "record_id": "cdfbe86e-d261-494f-9354-a9483bc6b837",
+      "matching_fields": [
+        "invoice_number",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [
+        "invoice_date"
+      ],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-fcdf1cffedf4a60f312689d2",
+      "record_id": "68e699c2-7870-4946-b0d0-7c1c8e937350",
+      "matching_fields": [
+        "invoice_number",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [
+        "invoice_date"
+      ],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-897712fbd8ee7b4b3409338c",
+      "record_id": "ef4c7b2b-0a7c-4a49-9984-8ba269be53f9",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-df1c76522869597c113db52c",
+      "record_id": "9f6440db-92cc-4db0-93d9-0d9b2a93cec3",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-76aad5451cc76e9becaf7871",
+      "record_id": "04cf6296-4fc7-4814-b98e-85a4a2843432",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-15d1394b9a5cbc3923246a8d",
+      "record_id": "60d4b750-fe25-41d2-9ff4-b6fb1bf9542f",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-5a66814412d6913b415ceec0",
+      "record_id": "f225fd26-883b-40fd-9004-a4d575f816a1",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-7c0fbb77abd8008bcd118827",
+      "record_id": "da5f885e-5596-4a9e-96b2-3fa8db6e5400",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-2b0a860c9cceb45bf7ddb318",
+      "record_id": "ea6258b0-2ba9-455e-be26-9a3928f6485e",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-58d72975f73d8b8feaf808b8",
+      "record_id": "a8ba71ab-8f6e-46a9-a53f-3f8b1d72b2ba",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-0d9a450aaa612b387d6f96ed",
+      "record_id": "4c2d98f2-6a48-49df-9487-9770da9388c9",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    },
+    {
+      "document_id": "mbi-65f10d8f850dd8a44be0b762",
+      "record_id": "6e908c87-2c43-4559-973a-c6d4ac7a2a73",
+      "matching_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier",
+        "quantity",
+        "unit_rate",
+        "subtotal",
+        "tax_rate",
+        "tax_amount",
+        "total"
+      ],
+      "mismatching_fields": [],
+      "parse_error": null,
+      "field_errors": {}
+    }
+  ],
+  "not_held_out_evaluation": true,
+  "not_selective_release_policy": true,
+  "null_normalization_is_not_native_abstention": true
+}

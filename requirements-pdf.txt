@@ -1,0 +1,2 @@
+# Optional rasterization only; not installed for the PNG development baseline.
+PyMuPDF==2.1

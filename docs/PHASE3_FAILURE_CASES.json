@@ -1,0 +1,24 @@
+[
+  {
+    "document_id": "mbi-83c1003e4fa5ddbae9987f28",
+    "template_family": "stacked_ledger",
+    "source_profile": "ambiguous_date",
+    "field_id": "invoice_date",
+    "source_display": "03/04/2026",
+    "expected": null,
+    "predicted": "2026-04-03",
+    "reason": "Source has no declared day/month convention; task requires null for ambiguous dates",
+    "record_id": "cdfbe86e-d261-494f-9354-a9483bc6b837"
+  },
+  {
+    "document_id": "mbi-fcdf1cffedf4a60f312689d2",
+    "template_family": "classic_items",
+    "source_profile": "ambiguous_date",
+    "field_id": "invoice_date",
+    "source_display": "03/04/2026",
+    "expected": null,
+    "predicted": "2026-04-03",
+    "reason": "Source has no declared day/month convention; task requires null for ambiguous dates",
+    "record_id": "68e699c2-7870-4946-b0d0-7c1c8e937350"
+  }
+]

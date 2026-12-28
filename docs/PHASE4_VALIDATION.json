@@ -1,0 +1,60 @@
+{
+  "phase": 4,
+  "gate": "construction_passed",
+  "scope": "metadata_assisted_development_construction_only",
+  "test_command": "python -m pytest -q",
+  "cpu_tests_passed": 194,
+  "cpu_test_duration_seconds": 19.39,
+  "diagnostic_command": "python -m scripts.operator_diagnostics --baseline-jsonl results/phase3-colab-import/999c6b59989e500b/run/dev_baseline.jsonl",
+  "parent_documents": 20,
+  "candidate_tests": 60,
+  "counts": {
+    "valid": 52,
+    "ineligible": 8
+  },
+  "per_operator": {
+    "value_swap": {
+      "valid": 18,
+      "ineligible": 2
+    },
+    "evidence_drop": {
+      "valid": 18,
+      "ineligible": 2
+    },
+    "distractor_shift": {
+      "valid": 16,
+      "ineligible": 4
+    }
+  },
+  "skip_reasons": {
+    "REPLACEMENT_FIELD_NOT_SUPPORTED": 2,
+    "EDIT_SURFACE_UNVERIFIED": 6
+  },
+  "numeric_shared_example_validity": "valid",
+  "source_dataset_sha256": "2092e58bda2b3b767c20d2ce437abecef2c68bbdcfd8961674b2709329a8ebdd",
+  "source_unchanged": true,
+  "followup_inferences": 0,
+  "model_relation_pass_rate": null,
+  "runtime_localizer_implemented": false,
+  "preview": "docs/phase4-operators-preview.png",
+  "diagnostic_report": "results/phase4-operators/construction_report.json",
+  "diagnostic_manifest": "results/phase4-operators/construction_manifest.jsonl",
+  "report_sha256": "ab1f2d3f0d818b3995506a0770172c1ff1998e143b11f4b8d37ac421ce427470",
+  "manifest_sha256": "0b47a191315df90b313d5e1fd73c9679e95f8b6509ce52af637b14d6729419b7",
+  "implementation_sha256": {
+    "src/evidence.py": "05dc3c303916ce006508459bc62e9b2452b9dfe6f0f19c627b4eb8c58f00653a",
+    "src/oracle.py": "2f5febf209b66584e36d49b6e1a0cc3e928b30aee5062ddc111c0d5ae6fc9a9b",
+    "scripts/operator_diagnostics.py": "168c57b6d2421c5656676a66c1951f71af1a8b09a6232415dac277b0d5aa67e0",
+    "tests/test_operators.py": "6fdbf7369f1362b66be09156655cc30440a342767311af9f1026dab6d805f1a6",
+    "src/operators/__init__.py": "625167400334a5a84b48b863bf811e3c0025b3d8f7696c97186ea0f20fbf8e24",
+    "src/operators/base.py": "b041fc6c5ace04519ab8a5752ea468e862c59907e42cd0bad94e1b29c726323a",
+    "src/operators/distractor.py": "0bb0306906d89ada0d9c6ff96c6e0d23ff7c90da22932cf3c64e26daff1b0f8f",
+    "src/operators/evidence_drop.py": "f569c26f423320ec31c338d46a4502c142e655d9168e6e48f93ff43c8bc6d4d6",
+    "src/operators/value_swap.py": "c366dbc2d13bd4ee4a1d1d922380ba13202f84c18bfb1e9ac7f79296e4a74782"
+  },
+  "limitations": [
+    "Metadata-assisted development construction only; no new model responses",
+    "Runtime requires independently validated complete localization and dependencies",
+    "Calibration, held-out inference and release policy remain pending"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "source": "independently_reviewed_phase5_development_only",
+  "archive_sha256": "dfb8ac494432097384bf2a96515501a2884042d4487e62d8fd5bbd38c43da7da",
+  "reads": 8,
+  "active_documents": 4,
+  "median_seconds": 43.85389962299996,
+  "min_seconds": 41.290766275000124,
+  "max_seconds": 47.07112454000003,
+  "estimated_test_seconds": 50,
+  "estimate_rule": "ceil(max observed development follow-up * 1.05 / 5) * 5",
+  "valid_candidates": 11,
+  "ineligible_candidates": 4,
+  "invalid_candidates": 0,
+  "eligible_utility": 1,
+  "inapplicable_utility": 0,
+  "utility_is_not_correctness_probability": true,
+  "limitation": "Eight selected reads across four active pages/two development families; unselected and new layouts unmeasured"
+}

@@ -1,0 +1,26 @@
+{
+  "phase": 3,
+  "g3_status": "passed",
+  "archive_sha256": "999c6b59989e500bbff7e31ba5e200541a24ba7b5fef594cd9b0b3175be30c12",
+  "source_fingerprint": "97d3800563fdc99e3d6c7b77b4791b66b1709d7aaf41264d0485938fef855998",
+  "exported_source_files_verified": 13,
+  "input_images_verified": 20,
+  "baseline_records_verified": 20,
+  "warmup_records": 2,
+  "live_calls_total": 22,
+  "records_by_session": {
+    "0955576d-0f5b-4c9a-98e1-2829cc7b9ae0": 6,
+    "caa65da5-6837-4035-bd0d-7a1c41141c76": 14
+  },
+  "jsonl_matches_checkpoints": true,
+  "source_manifest_matches_prior_review": true,
+  "replay_after_all_predictions": true,
+  "baseline_summaries_match_recomputed_timings": true,
+  "normalization_actions": 0,
+  "fully_correct_documents": 18,
+  "peak_allocated_gib": 9.821838855743408,
+  "peak_reserved_gib": 11.24609375,
+  "warmup_wall_seconds": 81.6913417799999,
+  "not_held_out_evaluation": true,
+  "uploaded_code_executed_locally": false
+}

@@ -1,0 +1,3 @@
+# CPU contract dependencies only. GPU dependencies are verified in Phase 1.
+pydantic==2.12.5
+PyYAML==6.0.3

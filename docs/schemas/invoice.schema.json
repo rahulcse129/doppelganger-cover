@@ -1,0 +1,141 @@
+{
+  "additionalProperties": false,
+  "description": "All nine keys are required; null means unsupported, never zero.\n\nThis is the normalized contract, not a parser for raw model text. Source\ntext, date ambiguity and normalization reasons belong in field decisions.\ntax_rate is percentage points: '18' means 18%, not 0.18.",
+  "properties": {
+    "invoice_number": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Invoice Number"
+    },
+    "invoice_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Invoice Date"
+    },
+    "supplier": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Supplier"
+    },
+    "quantity": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Quantity"
+    },
+    "unit_rate": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Unit Rate"
+    },
+    "subtotal": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Subtotal"
+    },
+    "tax_rate": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Tax Rate"
+    },
+    "tax_amount": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Tax Amount"
+    },
+    "total": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Total"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "invoice_date",
+    "supplier",
+    "quantity",
+    "unit_rate",
+    "subtotal",
+    "tax_rate",
+    "tax_amount",
+    "total"
+  ],
+  "title": "Invoice",
+  "type": "object"
+}

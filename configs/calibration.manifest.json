@@ -1,0 +1,316 @@
+{
+  "scope": "metadata_assisted_synthetic_calibration",
+  "count": 30,
+  "dataset_sha256": "2092e58bda2b3b767c20d2ce437abecef2c68bbdcfd8961674b2709329a8ebdd",
+  "calibration_labels_sha256": "84bce4d05313bf21f9295813896c5b7c13264d27b8b7153e9ea58622f89fff45",
+  "documents": [
+    {
+      "document_id": "mbi-e1fc95b1e25297cc554d4418",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-e1fc95b1e25297cc554d4418.png",
+      "image_path": "images/mbi-e1fc95b1e25297cc554d4418.png",
+      "image_sha256": "a90c2a7bea105f850513ff9e514e70735b73a5ae833c5d356aa0c486c4c1efb7",
+      "evidence_path": "evidence/mbi-e1fc95b1e25297cc554d4418.json",
+      "evidence_sha256": "9e019027466aebebcd3bc69b00a5c631acb104eefe77e347f7eb19f452663853"
+    },
+    {
+      "document_id": "mbi-b926239996f15f1b03bd4a28",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-b926239996f15f1b03bd4a28.png",
+      "image_path": "images/mbi-b926239996f15f1b03bd4a28.png",
+      "image_sha256": "6c31a6a36ff14828a6edc8fb8bc29105e67af25361a5febb2562c465ff8a598a",
+      "evidence_path": "evidence/mbi-b926239996f15f1b03bd4a28.json",
+      "evidence_sha256": "7c37645e633459f40ed6eae0261f79590cba95617898115addd4ed6aa56fd353"
+    },
+    {
+      "document_id": "mbi-0b3c0d2c78c2262cfdd0789e",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-0b3c0d2c78c2262cfdd0789e.png",
+      "image_path": "images/mbi-0b3c0d2c78c2262cfdd0789e.png",
+      "image_sha256": "1e14fe21cb579e080b66c9a2859d765d237ce7e9cdfc69ff8d1dbe5c9bf24b4e",
+      "evidence_path": "evidence/mbi-0b3c0d2c78c2262cfdd0789e.json",
+      "evidence_sha256": "a6f2b30243f4f723ad9d1349b69bee618c4feae9e2f2be4a194d1d9b2e9fc650"
+    },
+    {
+      "document_id": "mbi-86540cebc356b0bdf604e4aa",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-86540cebc356b0bdf604e4aa.png",
+      "image_path": "images/mbi-86540cebc356b0bdf604e4aa.png",
+      "image_sha256": "dce39a99182667b1cda2c7d870f923b7626b52cc5f784421a3194d09fed07f47",
+      "evidence_path": "evidence/mbi-86540cebc356b0bdf604e4aa.json",
+      "evidence_sha256": "6a3a515bd11c677f089cdb2ed6096fc63e125cc9fa883207b4fc853819ee20e8"
+    },
+    {
+      "document_id": "mbi-6de1e537863632773043f309",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-6de1e537863632773043f309.png",
+      "image_path": "images/mbi-6de1e537863632773043f309.png",
+      "image_sha256": "5b78f17338b09de263b185b30b3a8556268d9554169dae3c06aad2589912aba8",
+      "evidence_path": "evidence/mbi-6de1e537863632773043f309.json",
+      "evidence_sha256": "aac2a664dd55280a5e822d8af68dbd47c1907f84adfb433a76c69fb699d1c268"
+    },
+    {
+      "document_id": "mbi-2a8dcd1fd9a4ce633e457445",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-2a8dcd1fd9a4ce633e457445.png",
+      "image_path": "images/mbi-2a8dcd1fd9a4ce633e457445.png",
+      "image_sha256": "1a3795736ebb32c9c24ecd43cefdb4690ef4d71e278a18cbbf2a15bd11868ae7",
+      "evidence_path": "evidence/mbi-2a8dcd1fd9a4ce633e457445.json",
+      "evidence_sha256": "8148d496126b55792ea296aae052d0e8adc93466cb535a0cdca9ad827154e254"
+    },
+    {
+      "document_id": "mbi-7a3f3ea1d3de54e94273fce8",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-7a3f3ea1d3de54e94273fce8.png",
+      "image_path": "images/mbi-7a3f3ea1d3de54e94273fce8.png",
+      "image_sha256": "8a5ed75199669bb7a7250a5a6a8b30a0a40def7723510b8a9c2a4b688350d765",
+      "evidence_path": "evidence/mbi-7a3f3ea1d3de54e94273fce8.json",
+      "evidence_sha256": "97187bad742472b4f6356b54326cc7492c5e140bb9afe28b657153ba72c51ad5"
+    },
+    {
+      "document_id": "mbi-29e00f43173b465b374c5fd3",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-29e00f43173b465b374c5fd3.png",
+      "image_path": "images/mbi-29e00f43173b465b374c5fd3.png",
+      "image_sha256": "71cfd05c3c3407f8413f5881136854c1e83691aa7f94d7cbcf529ecda08a208b",
+      "evidence_path": "evidence/mbi-29e00f43173b465b374c5fd3.json",
+      "evidence_sha256": "7fc11972286313a72a0e9ea1bfc920bf5681bd8bd0a030ce06e33b938f8fcab9"
+    },
+    {
+      "document_id": "mbi-b139caeff13289901b186a51",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-b139caeff13289901b186a51.png",
+      "image_path": "images/mbi-b139caeff13289901b186a51.png",
+      "image_sha256": "c9265cb0562cf42e8ba26abe50ad9ddaf5d2ebd74656b18e8832b47b77342583",
+      "evidence_path": "evidence/mbi-b139caeff13289901b186a51.json",
+      "evidence_sha256": "f7f34883dcf58f0861504273bee33103cda6f9e8826c047ce373aa438ae03445"
+    },
+    {
+      "document_id": "mbi-01589a65c3bb7b34cccdf67b",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-01589a65c3bb7b34cccdf67b.png",
+      "image_path": "images/mbi-01589a65c3bb7b34cccdf67b.png",
+      "image_sha256": "b9ca3bfa4a154e52bb11e132039af2a4f1c5ff0aa401359d5e01ed7d6d9f3422",
+      "evidence_path": "evidence/mbi-01589a65c3bb7b34cccdf67b.json",
+      "evidence_sha256": "d0ff663ccd6830cd292ab9ebd7f30661bd5ca0cda3c6e3b51296b172981747c6"
+    },
+    {
+      "document_id": "mbi-f92064eb9e31dcfb9013afe3",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-f92064eb9e31dcfb9013afe3.png",
+      "image_path": "images/mbi-f92064eb9e31dcfb9013afe3.png",
+      "image_sha256": "52ed1e690e3cc5e66811897400b26ae7476052afa2ffdb8260de85de2839d496",
+      "evidence_path": "evidence/mbi-f92064eb9e31dcfb9013afe3.json",
+      "evidence_sha256": "f89d672ee002e3bc0410c4b5dea331afba6a5fb5d4024afd078554c77317e44e"
+    },
+    {
+      "document_id": "mbi-afedd4ba8fc4027ef8c30740",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-afedd4ba8fc4027ef8c30740.png",
+      "image_path": "images/mbi-afedd4ba8fc4027ef8c30740.png",
+      "image_sha256": "9944bf234fcf136ad2be0c8fd147eae517b1e2f3198570e1597e3769f98259a9",
+      "evidence_path": "evidence/mbi-afedd4ba8fc4027ef8c30740.json",
+      "evidence_sha256": "ec3660945cbfb4cdcf35c58ff4f1220f5ed690b3025756804afc8b0e8aa4432b"
+    },
+    {
+      "document_id": "mbi-ba377bd6a95813bd87c19d6b",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-ba377bd6a95813bd87c19d6b.png",
+      "image_path": "images/mbi-ba377bd6a95813bd87c19d6b.png",
+      "image_sha256": "33d82b4d5f0d91675dfc83aac338e19a0b55c81180a2d38921f57ed43f5b4d8e",
+      "evidence_path": "evidence/mbi-ba377bd6a95813bd87c19d6b.json",
+      "evidence_sha256": "7d1a7f3106415777478e7636ab500cde75cee95bcdd70b34e30141a865336bf6"
+    },
+    {
+      "document_id": "mbi-b15d9497d99c0bfafd285e42",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-b15d9497d99c0bfafd285e42.png",
+      "image_path": "images/mbi-b15d9497d99c0bfafd285e42.png",
+      "image_sha256": "1a312769213dc85c4994e0894eedf717612cb887a2cca79e796f1ad2f01b9588",
+      "evidence_path": "evidence/mbi-b15d9497d99c0bfafd285e42.json",
+      "evidence_sha256": "c152575bed43fa62afb49935e1d0c268a35d8e83a848951e5ccad670ff0896d6"
+    },
+    {
+      "document_id": "mbi-8e10330e773aaf0b6c551e48",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-8e10330e773aaf0b6c551e48.png",
+      "image_path": "images/mbi-8e10330e773aaf0b6c551e48.png",
+      "image_sha256": "c5c8dfe8bfe499bf26dbdd39d9f0de36bc93a700cd6f96579532b3ddcec44862",
+      "evidence_path": "evidence/mbi-8e10330e773aaf0b6c551e48.json",
+      "evidence_sha256": "321eabe477cb0cee7b335c8d86501df165a01b221c03dca0a61bbba77f11bb30"
+    },
+    {
+      "document_id": "mbi-a9b98d5d54aac210a9f27497",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-a9b98d5d54aac210a9f27497.png",
+      "image_path": "images/mbi-a9b98d5d54aac210a9f27497.png",
+      "image_sha256": "6017b39752609501f5d65a3b0c77464b0895f9124d21b279e0991721f3d111d6",
+      "evidence_path": "evidence/mbi-a9b98d5d54aac210a9f27497.json",
+      "evidence_sha256": "597363016263cec0be7711c1093a1b1bbb05751d5f07bc6262426f9f854b7b9b"
+    },
+    {
+      "document_id": "mbi-076979326beb61458ca158b3",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-076979326beb61458ca158b3.png",
+      "image_path": "images/mbi-076979326beb61458ca158b3.png",
+      "image_sha256": "b96008e9dfe8d8a02564cb9c26459d487d14bffc7a22fb5266f13ec3cba8e3e3",
+      "evidence_path": "evidence/mbi-076979326beb61458ca158b3.json",
+      "evidence_sha256": "8a1f1c6fd5354a8af5f33a4ebcaa768c7f80e91af2aa2547b41bf9f5578dc6b0"
+    },
+    {
+      "document_id": "mbi-37ed340249dbdcba340a7fbd",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-37ed340249dbdcba340a7fbd.png",
+      "image_path": "images/mbi-37ed340249dbdcba340a7fbd.png",
+      "image_sha256": "5f445444b4c1cbb603ae9f1019a8f6912ba946ee0ce8d75b9c7c3685df45b229",
+      "evidence_path": "evidence/mbi-37ed340249dbdcba340a7fbd.json",
+      "evidence_sha256": "1a2053d446114859bf5c1dc3568f4e97959b3f32f0a0e627d6fc20c1de739945"
+    },
+    {
+      "document_id": "mbi-b482ef86bf4018b517067595",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-b482ef86bf4018b517067595.png",
+      "image_path": "images/mbi-b482ef86bf4018b517067595.png",
+      "image_sha256": "703b61780cc0242f25b1cf74762640197e1ed0e6c20c34adb1b7efbe5859aafc",
+      "evidence_path": "evidence/mbi-b482ef86bf4018b517067595.json",
+      "evidence_sha256": "b2e8e601dce0405541dd48a22cf181ed7e5c069fb060156e3e6b5d2ac8f479b3"
+    },
+    {
+      "document_id": "mbi-a2369a1110079e3247285fd6",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-a2369a1110079e3247285fd6.png",
+      "image_path": "images/mbi-a2369a1110079e3247285fd6.png",
+      "image_sha256": "994728aba7137712f5f6e1b0bdc623ae390e017e40cc1ee42d43f445e428eb84",
+      "evidence_path": "evidence/mbi-a2369a1110079e3247285fd6.json",
+      "evidence_sha256": "aa2c3893f3480a05d68c6dfb4ac852e70ec1445039ecbf518f530e5075000fcd"
+    },
+    {
+      "document_id": "mbi-ad7d74a0ee5ab2ac5d5e0510",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-ad7d74a0ee5ab2ac5d5e0510.png",
+      "image_path": "images/mbi-ad7d74a0ee5ab2ac5d5e0510.png",
+      "image_sha256": "ff21713ae5808e9e8566eca81bae0e72d87f7403b5b831c15aacebe483454b0f",
+      "evidence_path": "evidence/mbi-ad7d74a0ee5ab2ac5d5e0510.json",
+      "evidence_sha256": "0d7c789f916e59df5102d714e844160b9d70bde60a63fbcc32345a2b3b9d95e3"
+    },
+    {
+      "document_id": "mbi-6afdbac302b93589d430b53d",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-6afdbac302b93589d430b53d.png",
+      "image_path": "images/mbi-6afdbac302b93589d430b53d.png",
+      "image_sha256": "f0a745760d993dffcc42fd6abfb24216c970026a26f0f38e0902b8de85864d47",
+      "evidence_path": "evidence/mbi-6afdbac302b93589d430b53d.json",
+      "evidence_sha256": "5a2ebb4e5907074aab3bc15eff9b7e9f6c884fdc4a645b907b819ba53f1fdc1b"
+    },
+    {
+      "document_id": "mbi-902a612958c80b6c65f5013a",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-902a612958c80b6c65f5013a.png",
+      "image_path": "images/mbi-902a612958c80b6c65f5013a.png",
+      "image_sha256": "6360a288daaafc50804c3e1db3422415281e4f3a4ac12ef68d021f1f03f57fb4",
+      "evidence_path": "evidence/mbi-902a612958c80b6c65f5013a.json",
+      "evidence_sha256": "e9b2973d01f961ad7ee48f6c4568aa16777a8d074d00e071edb2a405d0359d15"
+    },
+    {
+      "document_id": "mbi-c5d70654afbff9fca835618a",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-c5d70654afbff9fca835618a.png",
+      "image_path": "images/mbi-c5d70654afbff9fca835618a.png",
+      "image_sha256": "f52ca2e80dbab132e3546329ae216547e0c6d887a19b3c6d6d62f8ee6940fb67",
+      "evidence_path": "evidence/mbi-c5d70654afbff9fca835618a.json",
+      "evidence_sha256": "fdc6ed95b9617a1c3e9ea5d7bc6272899ef250aae8e69d9711aaba45cf45e8b7"
+    },
+    {
+      "document_id": "mbi-04d0afccd6d82bf4137a5cac",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-04d0afccd6d82bf4137a5cac.png",
+      "image_path": "images/mbi-04d0afccd6d82bf4137a5cac.png",
+      "image_sha256": "b0fd6bb6af270ed5dbb21763b0cf07bf7be6b915755aee70115055096218e9f0",
+      "evidence_path": "evidence/mbi-04d0afccd6d82bf4137a5cac.json",
+      "evidence_sha256": "b56b29a09c95d33c598ec4f10a9cbd55fd25bb087db63911b616b6ac8d9aeb44"
+    },
+    {
+      "document_id": "mbi-d2ccb3c8a5827b4c5778bad0",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-d2ccb3c8a5827b4c5778bad0.png",
+      "image_path": "images/mbi-d2ccb3c8a5827b4c5778bad0.png",
+      "image_sha256": "adde821405ff571d776aa52a52ec19ada08263ee3d1e75f33fc99d9a815384cc",
+      "evidence_path": "evidence/mbi-d2ccb3c8a5827b4c5778bad0.json",
+      "evidence_sha256": "599ce6f8a4c159909f42d96db8b9b8b97da790e89c25d0ede75481654634ac74"
+    },
+    {
+      "document_id": "mbi-ba8ed2a93eaba09c5285ee1f",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-ba8ed2a93eaba09c5285ee1f.png",
+      "image_path": "images/mbi-ba8ed2a93eaba09c5285ee1f.png",
+      "image_sha256": "e09649e56e041dc15ae1b15cc1031fd39e4340191750fee837400ab01112e1a6",
+      "evidence_path": "evidence/mbi-ba8ed2a93eaba09c5285ee1f.json",
+      "evidence_sha256": "de3bba2d3a7f0778c24bc3a26a321ca3c936944730a7fd6a0997f5febfc8776f"
+    },
+    {
+      "document_id": "mbi-e012824a91a899f29d58713d",
+      "split": "calibration",
+      "template_family": "supplier_sidebar",
+      "dataset_image_path": "runtime/calibration/images/mbi-e012824a91a899f29d58713d.png",
+      "image_path": "images/mbi-e012824a91a899f29d58713d.png",
+      "image_sha256": "143b529e0c6d34208f336bec216f81d5a3de1a5917e0f83c178321bd9a238625",
+      "evidence_path": "evidence/mbi-e012824a91a899f29d58713d.json",
+      "evidence_sha256": "599d02eabd39b8a7a800d6e10f38debcde4637b462c2f07124a85e3bfc95ed31"
+    },
+    {
+      "document_id": "mbi-9ac1b6bad81f4885d448c653",
+      "split": "calibration",
+      "template_family": "narrow_receipt",
+      "dataset_image_path": "runtime/calibration/images/mbi-9ac1b6bad81f4885d448c653.png",
+      "image_path": "images/mbi-9ac1b6bad81f4885d448c653.png",
+      "image_sha256": "f4c66556aee53f4478dbdcc763b91d7efc7cbc7c8a6deada5b0f5cddf0309f1c",
+      "evidence_path": "evidence/mbi-9ac1b6bad81f4885d448c653.json",
+      "evidence_sha256": "152c4553f87041fc1b8cbfd5e613e4f400bf730de8809678ebc1e8e529bd0b4d"
+    },
+    {
+      "document_id": "mbi-c6840ed246ee66eb569eca70",
+      "split": "calibration",
+      "template_family": "landscape_register",
+      "dataset_image_path": "runtime/calibration/images/mbi-c6840ed246ee66eb569eca70.png",
+      "image_path": "images/mbi-c6840ed246ee66eb569eca70.png",
+      "image_sha256": "8351b40be2ea1e621f60926a4cdda19016ab4d73d3c9304596b44e203b584c25",
+      "evidence_path": "evidence/mbi-c6840ed246ee66eb569eca70.json",
+      "evidence_sha256": "5058914598f858011f632e4bec9e2e55bc977e378ca513588c5df1480abd94a0"
+    }
+  ],
+  "practice": {
+    "document_id": "practice-runtime-454934b266dde2ca",
+    "split": "practice",
+    "image_path": "practice/source.png",
+    "image_sha256": "454934b266dde2ca47dd2f568b7596ac0e3c3a4c15bebb5e25d5479ed91a6f5a",
+    "evidence_path": "practice/evidence.json",
+    "evidence_sha256": "1f5e19b13009e30db9d44041aa150affb3fcbe7c60acdf787d2a159d9468f089"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "SYN-EXAMPLE-002",
+  "invoice_date": null,
+  "supplier": "Example Synthetic Supplier",
+  "quantity": "1",
+  "unit_rate": "0.00",
+  "subtotal": "0.00",
+  "tax_rate": null,
+  "tax_amount": null,
+  "total": "0.00"
+}

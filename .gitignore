@@ -1,0 +1,42 @@
+# Local environments and Python output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+htmlcov/
+.coverage
+
+# Secrets; only the empty template belongs in the repository
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Source uploads, model weights and generated experiment artifacts
+uploads/
+models/
+.cache/
+data/generated/
+data/phase5-pilot/
+data/phase6-calibration/
+data/external/
+data/private/
+results/*
+!results/README.md
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Editor and operating system files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

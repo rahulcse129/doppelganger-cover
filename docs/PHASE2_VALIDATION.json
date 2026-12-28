@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "dataset": "MorphBench-India",
+  "dataset_sha256": "2092e58bda2b3b767c20d2ce437abecef2c68bbdcfd8961674b2709329a8ebdd",
+  "counts": {
+    "development": 20,
+    "calibration": 30,
+    "held_out": 50
+  },
+  "total_documents": 100,
+  "evaluated_fields": 900,
+  "families": {
+    "stacked_ledger": 10,
+    "classic_items": 10,
+    "supplier_sidebar": 10,
+    "narrow_receipt": 10,
+    "landscape_register": 10,
+    "split_panels": 10,
+    "footer_summary": 10,
+    "boxed_nine_grid": 10,
+    "summary_left": 10,
+    "commercial_blocks": 10
+  },
+  "profiles": {
+    "complete": 10,
+    "indian_grouping": 10,
+    "textual_date": 10,
+    "absent_tax": 10,
+    "ambiguous_date": 10,
+    "absent_supplier": 10,
+    "mild_scan": 10,
+    "distractors": 10,
+    "repeated_total": 10,
+    "zero_amounts": 10
+  },
+  "answerability": {
+    "supported": 850,
+    "absent": 40,
+    "ambiguous": 10
+  },
+  "value_regions": 870,
+  "duplicate_images": 0,
+  "family_leakage": false,
+  "runtime_contains_truth": false,
+  "external_documents": 0,
+  "inference_performed": false
+}

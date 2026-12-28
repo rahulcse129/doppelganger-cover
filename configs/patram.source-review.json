@@ -1,0 +1,32 @@
+{
+  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "files": {
+    "added_tokens.json": "a095ac062971e2eb99b00e8044e0576e74d68b52ac75a249be7bf220bf604aa5",
+    "chat_template.jinja": "3a3e4d5248a65ea4e94ea302cfb262f1288654ffc3eb069f26ca4f7512bf2104",
+    "config.json": "d4191f063236fd7d951b92af58b087cf6a2e544b32cb2696713a99847678b002",
+    "configuration_patram15.py": "c1dd6bd386711cd6ffc7f1fe21400a072ce25dbd7759de5b7ae4dbf37191ed6d",
+    "examples/hf_examples.py": "3875523c1b4a6c8079a8d239edecc173348cc5f313c0787da0fabab66f1d9322",
+    "examples/inference_hf.py": "2ec88bbb80f2c056e6df17e41fc2b2d9894f2206817988fb007892d50788a8e1",
+    "examples/vllm_examples.py": "1f6a5f10190c6411b355e669214f792a18cec9d8d4ddbf859d57a03928c68ac7",
+    "generation_config.json": "0b80156d50a8afada60c988157f3fbf12abf7c0d21907352e85d3cba899c870d",
+    "image_processing_patram15.py": "0593eae724a3249930e8d4b4fdbd8ef4cf76b6177253effecbf8e332f1ca1504",
+    "model.safetensors.index.json": "9b85b2e13d75d8a7a58c6e920d0f21cd75b80537a21510841e88b0e009ef3ee3",
+    "modeling_patram15.py": "c5b8fcd7c7a8b39085ae2f905bef717e10a7544b39d65aa56c171375462c8275",
+    "preprocessor_config.json": "108542a4afaef43df1f5b8c1cf0edd40b4c1c61edaf335407703b9c35ac9cd61",
+    "processing_patram15.py": "7792b35d2221507eae224695cd16426b888aac3a8ee8243eb4c76865b0550265",
+    "processor_config.json": "911f5731440db18d33062e29a356034c1767eb9696961bcd494f3d155ed1406f",
+    "special_tokens_map.json": "70a0439bd4b4258c49ef9fa394a52166f6494ef99a331c5b013ca0e7600d9a11",
+    "tokenizer.json": "66a2ca893023286be67ffec59c9c565e16a8479253822efbd1838cf29795885a",
+    "tokenizer_config.json": "eb752aad122acda7fa2c87c10eebdc64dbcab66b3862506e93e29514902435a2",
+    "video_preprocessor_config.json": "b9aedb6b450a1822bbd47637ce029e3e4306c3f5256cb65cc38a209fe23fdfea",
+    "video_processing_patram15.py": "86260ac3f3f03aa0ceed601f06ec64b9fc572804b83c76b7f2d5eef3c1958609",
+    "vision_ops_patram15.py": "ca428a5da4781b1cbf53b54857d738c612d35acd47bc43dbb0d96da4b63d5d08",
+    "vllm_patch/chat_template_trained.jinja": "3a3e4d5248a65ea4e94ea302cfb262f1288654ffc3eb069f26ca4f7512bf2104",
+    "vllm_patch/patram15_vllm0.30.0_patched.py": "3367bcfbeb323baabc40b0da9e2c4cb170792a052137ee6784d497dc06cd4274",
+    "vllm_patch/register_arch.py": "786fee5d30057b8dcfdf4cfa0ef676af74034f5633022454a82b742fba8fc56e",
+    "vocab.json": "a9fc20cb100397eb2f8ee81ece70fa392cff1fc13c4944bfa405a779cfa2bed8"
+  },
+  "reviewed_at": "2026-12-27T15:10:09.563168+00:00",
+  "acknowledged_by": "Colab notebook operator",
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "model_id": "bharatgenai/Patram1.5-7B",
+  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "precision": "4bit",
+  "max_new_tokens": 512,
+  "timeout_seconds": 180,
+  "seed": 20261225,
+  "profile_runs": 10,
+  "prompt_path": "prompts/invoice.v1.txt"
+}
